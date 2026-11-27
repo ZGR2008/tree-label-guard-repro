@@ -1,0 +1,17 @@
+{
+  "command": [
+    "<REFERENCE_PYTHON>/Scripts/python.exe",
+    "-B",
+    "-X",
+    "utf8",
+    "r5/tools/native_worker.py",
+    "Accent",
+    "20261124",
+    "guard",
+    "r5/study/inputs/Accent/20261124.npz",
+    "6f61efb3d0d3d8b1e3bbc110325e7e7b500e74ae67047fb77791f4d81b715451",
+    "r5/study/run/native/Accent/20261124/guard",
+    "0"
+  ],
+  "exit_code": 0
+}

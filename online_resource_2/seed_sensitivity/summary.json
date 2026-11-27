@@ -1,0 +1,77 @@
+{
+  "status": "PASS",
+  "protocol_lock_sha256": "07608dce8416ac00dd1b6d4402aa1bbeaefdb9eafd70beb98667e2ab10b64ec2",
+  "prediction_seal_sha256": "ebf472aa6d53805f80561894e184a355a710632d298a6767cd3f2b45befbeaed",
+  "scoring_began_at_beijing": "2026-11-27T10:54:56.827+08:00",
+  "scoring_finished_at_beijing": "2026-11-27T10:54:57.390+08:00",
+  "query_appearances_per_tree_seed": 19571,
+  "pooled_pairs_across_tree_seeds": 97855,
+  "original_reference_partitions_matched": 16,
+  "native_fits": 160,
+  "limits_by_task": {
+    "Glass": {
+      "delta_pp": [
+        -0.9433962264150944,
+        0.9433962264150944
+      ],
+      "official_search_range": [
+        3,
+        5
+      ],
+      "guard_interception_range": [
+        2,
+        5
+      ],
+      "residual_guard_searches": 0,
+      "zero_search_splits_over_all_5_tree_seeds": 0
+    },
+    "Robot": {
+      "delta_pp": [
+        -0.021994134897360705,
+        0.01466275659824047
+      ],
+      "official_search_range": [
+        1,
+        6
+      ],
+      "guard_interception_range": [
+        2,
+        6
+      ],
+      "residual_guard_searches": 0,
+      "zero_search_splits_over_all_5_tree_seeds": 11
+    },
+    "WiFi": {
+      "delta_pp": [
+        -0.22,
+        -0.02
+      ],
+      "official_search_range": [
+        6,
+        14
+      ],
+      "guard_interception_range": [
+        6,
+        11
+      ],
+      "residual_guard_searches": 0,
+      "zero_search_splits_over_all_5_tree_seeds": 5
+    },
+    "Accent": {
+      "delta_pp": [
+        -1.696969696969697,
+        1.2121212121212122
+      ],
+      "official_search_range": [
+        6,
+        13
+      ],
+      "guard_interception_range": [
+        7,
+        10
+      ],
+      "residual_guard_searches": 0,
+      "zero_search_splits_over_all_5_tree_seeds": 2
+    }
+  }
+}

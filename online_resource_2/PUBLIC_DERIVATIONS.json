@@ -1,0 +1,1772 @@
+{
+  "source_archive": "Historical guard evaluation supplement",
+  "source_archive_sha256": "c112cfd8f51f3ab3b8e9532e9841adc7f317a8c0dcc99208da52586a30a6b890",
+  "source_member_digests_sha256": "838012e9fc5ce59f120bc5a5a94e79f809d2c3eb7fc3a46182c9396049f9385e",
+  "edited_members": [
+    {
+      "file": "README.md",
+      "reason": "public release documentation",
+      "source": {
+        "bytes": 4167,
+        "sha256": "a9e3abf9a31413317953161fafb92b799add1b53451e56d0af8d25b0510216e6"
+      },
+      "public": {
+        "bytes": 6746,
+        "sha256": "d482f8b15d87bfbede9b810cd5471b0a63a0570230f87e41ac30ba69a796fa6c"
+      }
+    },
+    {
+      "file": "r5/prospective_guard_protocol.md",
+      "reason": "workspace name replaced in protocol prose",
+      "source": {
+        "bytes": 8145,
+        "sha256": "f531642e28583e6ff0296ff15d2c7d8fd2be7c5900cd2549f1a5d8cbed2565de"
+      },
+      "public": {
+        "bytes": 8136,
+        "sha256": "1b4628ffbeed4b8d7c6ee37e9b226fe45234a144c81f1e2430c21dfc9ebd1457"
+      }
+    },
+    {
+      "file": "r5/provenance/guard_io.py",
+      "reason": "historical input paths made configurable",
+      "source": {
+        "bytes": 4687,
+        "sha256": "8dfc7a3e30754154fe8d9f521aebcb8214d0f1de15b9d99c41e77a367dfcd376"
+      },
+      "public": {
+        "bytes": 4825,
+        "sha256": "f1f512e66004509d97e326336cb9a8c5460b1aac20cb899ee471d41757259f71"
+      }
+    },
+    {
+      "file": "r5/provenance/native_build/build_native.py",
+      "reason": "local toolchain setup made configurable",
+      "source": {
+        "bytes": 10228,
+        "sha256": "040cd8e7194157cc552f7057ba9b58e518abfd6384d9d9f93a331939072c909d"
+      },
+      "public": {
+        "bytes": 10144,
+        "sha256": "b998a639e1e862767483c2733e515f876a55631f78c74bc1ab7704a84bb6bab2"
+      }
+    },
+    {
+      "file": "r5/provenance/native_build/control/build_1/commands.json",
+      "reason": "host paths in recorded command and runtime metadata",
+      "source": {
+        "bytes": 2912,
+        "sha256": "d757ec5aa42a073cdd2db630e52a3b412d7e87b9bfc2c615c31fc3de4b5fb16a"
+      },
+      "public": {
+        "bytes": 2266,
+        "sha256": "378ae1caa578f7feef91a00e8e3488df48ce06880fb5ba39996f87a9404f79cd"
+      }
+    },
+    {
+      "file": "r5/provenance/native_build/guard/build_1/commands.json",
+      "reason": "host paths in recorded command and runtime metadata",
+      "source": {
+        "bytes": 2898,
+        "sha256": "cb87292e9e2173ba76e58ce09c9f14830ee51eb133df6a9c4d520106e3bdf5b3"
+      },
+      "public": {
+        "bytes": 2252,
+        "sha256": "5c201999b3cee5b638bc2ea4232cfb038daccf96f33b8a05b833c98ddc06c305"
+      }
+    },
+    {
+      "file": "r5/provenance/native_build/read_toolchain.cmd",
+      "reason": "local toolchain setup made configurable",
+      "source": {
+        "bytes": 145,
+        "sha256": "e6f294b0499e2dd3c97456b255105d0966bf4904f1d02702389a84fe990b813c"
+      },
+      "public": {
+        "bytes": 115,
+        "sha256": "33e8e426698781a05de136411f5d0d7c8ca3ea3345a55dd2418fff8bc036a9df"
+      }
+    },
+    {
+      "file": "r5/provenance/native_build/unit_receipt.json",
+      "reason": "host paths in recorded command and runtime metadata",
+      "source": {
+        "bytes": 9189,
+        "sha256": "638928b037df153e1e96cf7f404b00d1ab15939d36a3bb27b41beb6325045593"
+      },
+      "public": {
+        "bytes": 8710,
+        "sha256": "3e1732b44382e589c99ba6edbd23aa2c750e673fe34d09c013c785724ea32c20"
+      }
+    },
+    {
+      "file": "r5/study/environment.json",
+      "reason": "host paths and localized compiler output in runtime metadata",
+      "source": {
+        "bytes": 21206,
+        "sha256": "23262e31885e637891600312b1eaa961cd85a966d36a62281f86cc240983529e"
+      },
+      "public": {
+        "bytes": 17116,
+        "sha256": "952e53b3a7328343b989f260e89df69a657cb3aa66d7d3e2baa2908a98af5c3f"
+      }
+    },
+    {
+      "file": "r5/study/run/native/Accent/20261124/control/completion.json",
+      "reason": "host paths in recorded command and runtime metadata",
+      "source": {
+        "bytes": 1168,
+        "sha256": "9532a55b3e77a21d0fc267e3bc031745f1f7a8e5bb5df39bbe9bf98d9f7123c2"
+      },
+      "public": {
+        "bytes": 1089,
+        "sha256": "c88edc2cae6a828ecefeb49ab2a9cbc80288c9044d4eb7758c45a91add2aaed6"
+      }
+    },
+    {
+      "file": "r5/study/run/native/Accent/20261124/control/intake.json",
+      "reason": "host paths in recorded command and runtime metadata",
+      "source": {
+        "bytes": 5502,
+        "sha256": "d8e1f6872ed2ae2924487d2ecabe28c9c013b646a66a6918b8407c7ba552362e"
+      },
+      "public": {
+        "bytes": 5118,
+        "sha256": "308a8864f3e5b2fba4219eb82293ea95b38e1523a86df3e7182c22cd4996bf81"
+      }
+    },
+    {
+      "file": "r5/study/run/native/Accent/20261124/control/process.json",
+      "reason": "host paths in recorded command and runtime metadata",
+      "source": {
+        "bytes": 586,
+        "sha256": "7c067ef8f0b9469a2f96c2e615143f0aa806fbdce9f220b2e53846b19e0c4c4d"
+      },
+      "public": {
+        "bytes": 370,
+        "sha256": "e2e5c6eb2fc4fa427b9326008561896e06825acc02ad831bcaf1c779c361ae8d"
+      }
+    },
+    {
+      "file": "r5/study/run/native/Accent/20261124/guard/completion.json",
+      "reason": "host paths in recorded command and runtime metadata",
+      "source": {
+        "bytes": 1168,
+        "sha256": "72c97ec5327f6cc90a2bf79f46eb5c252ce22dd00931db718fc0cc5add850f55"
+      },
+      "public": {
+        "bytes": 1089,
+        "sha256": "4ae2c0c255ce0c8df7ef08da539a2fb138d79357dc9d2eaa2cf3339ee92105a0"
+      }
+    },
+    {
+      "file": "r5/study/run/native/Accent/20261124/guard/intake.json",
+      "reason": "host paths in recorded command and runtime metadata",
+      "source": {
+        "bytes": 5496,
+        "sha256": "51d1f7d981d7f5084c503abf98d119757b0e62ae2c40fb77f9e56b7def625527"
+      },
+      "public": {
+        "bytes": 5112,
+        "sha256": "2fa8378d705ddb1ecb33f2e4715b432f0c92ed4679104b8dd00c9df548171e8e"
+      }
+    },
+    {
+      "file": "r5/study/run/native/Accent/20261124/guard/process.json",
+      "reason": "host paths in recorded command and runtime metadata",
+      "source": {
+        "bytes": 582,
+        "sha256": "941b7c30ffdd58713d1ea2fe30adf4cf61f605537f73e627af5b8ded8105d7d0"
+      },
+      "public": {
+        "bytes": 366,
+        "sha256": "61152cbe92bb98bb0a09d84b1821a85011981b5f9f13bdccedc3a053a92feaf8"
+      }
+    },
+    {
+      "file": "r5/study/run/native/Accent/20261124/official/completion.json",
+      "reason": "host paths in recorded command and runtime metadata",
+      "source": {
+        "bytes": 1168,
+        "sha256": "f22eaba1663ae54c3818e9b03624e200dee1d2af921e2a82a40f4499987533f2"
+      },
+      "public": {
+        "bytes": 1089,
+        "sha256": "f095f8d2c3e0e331aa6194509483bc8198b8e28fb4af7352589a900955db5912"
+      }
+    },
+    {
+      "file": "r5/study/run/native/Accent/20261124/official/intake.json",
+      "reason": "host paths in recorded command and runtime metadata",
+      "source": {
+        "bytes": 5481,
+        "sha256": "81bfddc0ce6f3be2ccf2534b9f55d8c58916d5f1c62769d45fa2429321dbc739"
+      },
+      "public": {
+        "bytes": 5129,
+        "sha256": "90eca0fa8e281283e4fee3faf45ecbb25aa8c43ff1ac4cee9635321759aea019"
+      }
+    },
+    {
+      "file": "r5/study/run/native/Accent/20261124/official/process.json",
+      "reason": "host paths in recorded command and runtime metadata",
+      "source": {
+        "bytes": 588,
+        "sha256": "b4e783d6b9577558924a11281720482ef2a022bc787b503c100f7e6de56f77c0"
+      },
+      "public": {
+        "bytes": 372,
+        "sha256": "5eb2b7bfd854bcacd92381304d252391761f498ef42c0b939f5729f98b8165c3"
+      }
+    },
+    {
+      "file": "r5/study/run/native/Accent/20261125/control/completion.json",
+      "reason": "host paths in recorded command and runtime metadata",
+      "source": {
+        "bytes": 1168,
+        "sha256": "fe5e3823235bb28a2e343ca6e70785bc7f717161f395fd45bfa119ed18e42c39"
+      },
+      "public": {
+        "bytes": 1089,
+        "sha256": "864e8b848eac393adc53839451aec4fe6b2d493c252a8bf98d1039f5dc7f2ae7"
+      }
+    },
+    {
+      "file": "r5/study/run/native/Accent/20261125/control/intake.json",
+      "reason": "host paths in recorded command and runtime metadata",
+      "source": {
+        "bytes": 5502,
+        "sha256": "42b60ecb4484e11a055321ccf4a8a8976ea6bdfbd0fbd5604630b9cca3c3e9a9"
+      },
+      "public": {
+        "bytes": 5118,
+        "sha256": "b9879fe40078c2a3d25f31960d53aa3be75c55fdc0184223f9e26ae280008d87"
+      }
+    },
+    {
+      "file": "r5/study/run/native/Accent/20261125/control/process.json",
+      "reason": "host paths in recorded command and runtime metadata",
+      "source": {
+        "bytes": 586,
+        "sha256": "03b4fdeb5b5a53ffcda6b5e3cabaadc5be82766f3e38265c818591f053885e50"
+      },
+      "public": {
+        "bytes": 370,
+        "sha256": "8eec0f768794a62dd3bf0d6f15255b2d3d74406272d3d28541f22a6a600fc392"
+      }
+    },
+    {
+      "file": "r5/study/run/native/Accent/20261125/guard/completion.json",
+      "reason": "host paths in recorded command and runtime metadata",
+      "source": {
+        "bytes": 1168,
+        "sha256": "00ef4029a8ce64abc2aaa70d484f8ce78be472235cc427de9881c61bb28e8c80"
+      },
+      "public": {
+        "bytes": 1089,
+        "sha256": "5d228c50f18248b1b555554eee048d70545099dfdcc9656e64135adbe679c3b2"
+      }
+    },
+    {
+      "file": "r5/study/run/native/Accent/20261125/guard/intake.json",
+      "reason": "host paths in recorded command and runtime metadata",
+      "source": {
+        "bytes": 5496,
+        "sha256": "2ee9295ef4de0595174a505fe913b8e4a00e6bae4b75e676b924a39c4170665a"
+      },
+      "public": {
+        "bytes": 5112,
+        "sha256": "a433f278200d7caf42bcce2d54c5eb0166b6b224dea53d71bfa63ca7f73abbeb"
+      }
+    },
+    {
+      "file": "r5/study/run/native/Accent/20261125/guard/process.json",
+      "reason": "host paths in recorded command and runtime metadata",
+      "source": {
+        "bytes": 582,
+        "sha256": "35e073101f562704a0b6f76cfb0c15d112f006ac7d600ab6864c16cc59341095"
+      },
+      "public": {
+        "bytes": 366,
+        "sha256": "034a0673c7e8b5e582f5e000245dd6624f937ecce9ae2bcd78ce27fcc8c626d9"
+      }
+    },
+    {
+      "file": "r5/study/run/native/Accent/20261125/official/completion.json",
+      "reason": "host paths in recorded command and runtime metadata",
+      "source": {
+        "bytes": 1168,
+        "sha256": "f6601d512883f1371b94c4b6b01cd85228ed3f6b9269466329c7554825be55f6"
+      },
+      "public": {
+        "bytes": 1089,
+        "sha256": "f680f47f44837a8ce85db84ce7f9df955f7d8e83623d0b85f0853991962954c4"
+      }
+    },
+    {
+      "file": "r5/study/run/native/Accent/20261125/official/intake.json",
+      "reason": "host paths in recorded command and runtime metadata",
+      "source": {
+        "bytes": 5481,
+        "sha256": "c4375cc9677e5253901c2be3a5e5f524250dbcde11a642901577c2518f79f097"
+      },
+      "public": {
+        "bytes": 5129,
+        "sha256": "6bfa9e59111d4d6b794835596b0f658bd41e378b729142dc10d1329ab067352c"
+      }
+    },
+    {
+      "file": "r5/study/run/native/Accent/20261125/official/process.json",
+      "reason": "host paths in recorded command and runtime metadata",
+      "source": {
+        "bytes": 588,
+        "sha256": "369cc04200db355be5b680e38403af211a7341bd7a84d160827d375264918efb"
+      },
+      "public": {
+        "bytes": 372,
+        "sha256": "bbd75cd947f19b4c3a445b246a58eec43ed85d5e96a4840d1f577fcdc01949cc"
+      }
+    },
+    {
+      "file": "r5/study/run/native/Accent/20261126/control/completion.json",
+      "reason": "host paths in recorded command and runtime metadata",
+      "source": {
+        "bytes": 1168,
+        "sha256": "33379ad1419bd359e53368ed9c10561d15ade50ba212757243f031b5bfd68bb1"
+      },
+      "public": {
+        "bytes": 1089,
+        "sha256": "8055abf10d249c5fcb61ba87ae199e6acd63ca349333ddf58a1717342cb04b20"
+      }
+    },
+    {
+      "file": "r5/study/run/native/Accent/20261126/control/intake.json",
+      "reason": "host paths in recorded command and runtime metadata",
+      "source": {
+        "bytes": 5502,
+        "sha256": "b4b982a43c5b22b719145fc017322a3f403cc12f18401a5f63fc01b24842b706"
+      },
+      "public": {
+        "bytes": 5118,
+        "sha256": "f440b1020e703ed282b9274fcb4c15421dff12afa50fccd187c0bb2f030f24bd"
+      }
+    },
+    {
+      "file": "r5/study/run/native/Accent/20261126/control/process.json",
+      "reason": "host paths in recorded command and runtime metadata",
+      "source": {
+        "bytes": 586,
+        "sha256": "0b2cd8c32fb6402a5205332aef4667dac320d14bf291c2b4a7e5633448820af9"
+      },
+      "public": {
+        "bytes": 370,
+        "sha256": "01fc6d3de8ec7ff82ce24c492e13d0ed340d80da9c0463b20963c7237c77973b"
+      }
+    },
+    {
+      "file": "r5/study/run/native/Accent/20261126/guard/completion.json",
+      "reason": "host paths in recorded command and runtime metadata",
+      "source": {
+        "bytes": 1168,
+        "sha256": "42b30c6f1002ab1c70cf596d599d5cfcbd304070d00338f04451f65cb62250ad"
+      },
+      "public": {
+        "bytes": 1089,
+        "sha256": "2292075d97535589157368b7c8b31ea48203b9869f4a15368f21812d4e6dfb77"
+      }
+    },
+    {
+      "file": "r5/study/run/native/Accent/20261126/guard/intake.json",
+      "reason": "host paths in recorded command and runtime metadata",
+      "source": {
+        "bytes": 5496,
+        "sha256": "11851e6ad7b0e8a4183155b2590380739b44b773cb2220eb8185b9d837fb1e96"
+      },
+      "public": {
+        "bytes": 5112,
+        "sha256": "837a66ba7546c230ae443be6a2a831bd1ce0e8a4b91a02a115625d2825dea699"
+      }
+    },
+    {
+      "file": "r5/study/run/native/Accent/20261126/guard/process.json",
+      "reason": "host paths in recorded command and runtime metadata",
+      "source": {
+        "bytes": 582,
+        "sha256": "d34e34b04f6b4491d8d2c0ad5baf1a266583b0925d4c3f3877e02564c3288e3e"
+      },
+      "public": {
+        "bytes": 366,
+        "sha256": "fc54d2901d9cd53d308efaca1cad843a20dbabf21880044bd7dd2d4a72e375db"
+      }
+    },
+    {
+      "file": "r5/study/run/native/Accent/20261126/official/completion.json",
+      "reason": "host paths in recorded command and runtime metadata",
+      "source": {
+        "bytes": 1168,
+        "sha256": "ffdeb78e502da9977f81ab3eb53bfb7265149d61bb8ca43b1d77fdb2d9993dac"
+      },
+      "public": {
+        "bytes": 1089,
+        "sha256": "cecc0f016449298c25ade17106aadeaf6508096c34ae5c02612d52f9730b13b6"
+      }
+    },
+    {
+      "file": "r5/study/run/native/Accent/20261126/official/intake.json",
+      "reason": "host paths in recorded command and runtime metadata",
+      "source": {
+        "bytes": 5481,
+        "sha256": "e1a35ebc3b1f797918efa3685fe61750db7ff10fd9b631019b38c00dd25f17ad"
+      },
+      "public": {
+        "bytes": 5129,
+        "sha256": "8d3264dfa08cd49fdd8393a542f87f60ca7d75b84995b402aa6ad53701a94243"
+      }
+    },
+    {
+      "file": "r5/study/run/native/Accent/20261126/official/process.json",
+      "reason": "host paths in recorded command and runtime metadata",
+      "source": {
+        "bytes": 588,
+        "sha256": "16757b9ea4cba4c08b39c2d6bed76c8e7dd091107527137d135c3fba1e092fb2"
+      },
+      "public": {
+        "bytes": 372,
+        "sha256": "2ab042cfa9bf9320903c4e50f2453978382a1291444d827ec9173f4156cf8c9d"
+      }
+    },
+    {
+      "file": "r5/study/run/native/Accent/20261127/control/completion.json",
+      "reason": "host paths in recorded command and runtime metadata",
+      "source": {
+        "bytes": 1168,
+        "sha256": "772340eebf58b8ed83c97d8267f27eaacd19cdc7efecd88dc202320c599a0579"
+      },
+      "public": {
+        "bytes": 1089,
+        "sha256": "c62ceb98c9c0b918f4e60aab6d899f83edc543e282956500f1a73bb33345a78d"
+      }
+    },
+    {
+      "file": "r5/study/run/native/Accent/20261127/control/intake.json",
+      "reason": "host paths in recorded command and runtime metadata",
+      "source": {
+        "bytes": 5502,
+        "sha256": "1711cb3dc4487314aab10b2d28c4209ff505abfe9eeca9e5c01ca904fb3dde3e"
+      },
+      "public": {
+        "bytes": 5118,
+        "sha256": "17b8ebf6ff43b1daf44cc399343d9a24781ce6c7cae2a099c41aca7288610f5a"
+      }
+    },
+    {
+      "file": "r5/study/run/native/Accent/20261127/control/process.json",
+      "reason": "host paths in recorded command and runtime metadata",
+      "source": {
+        "bytes": 586,
+        "sha256": "2aa38783a0b5c164e64d0fcaf59c13d5ddf5e4ac1a933d0b568a40789cb99f74"
+      },
+      "public": {
+        "bytes": 370,
+        "sha256": "ad5bb4261e0b3fabadc10cbf70169ec2ceaa2c2f15ce402186a6edd742393d29"
+      }
+    },
+    {
+      "file": "r5/study/run/native/Accent/20261127/guard/completion.json",
+      "reason": "host paths in recorded command and runtime metadata",
+      "source": {
+        "bytes": 1168,
+        "sha256": "e8ec9949ccbe8b2a229fd8c1f9d38f990f3f2d449ec9d2c2b3c5683536189e0f"
+      },
+      "public": {
+        "bytes": 1089,
+        "sha256": "bd69b226edacd0306500a9d1b39bfeaafaddebb11c2bd96ad2434b5f5d24ae09"
+      }
+    },
+    {
+      "file": "r5/study/run/native/Accent/20261127/guard/intake.json",
+      "reason": "host paths in recorded command and runtime metadata",
+      "source": {
+        "bytes": 5496,
+        "sha256": "2df733e5a9483fa7a16dcb47a0c05d0a5b1d1ab8826fc1f824765c8039f2d4c6"
+      },
+      "public": {
+        "bytes": 5112,
+        "sha256": "547a098418ed778396879404ccb18bb8f69c164fff4eb43b71c533b3e2e52175"
+      }
+    },
+    {
+      "file": "r5/study/run/native/Accent/20261127/guard/process.json",
+      "reason": "host paths in recorded command and runtime metadata",
+      "source": {
+        "bytes": 582,
+        "sha256": "76bb9ef679fb981b084365d95910a9bbada7fe3447b6f569ba6a9e34874576a5"
+      },
+      "public": {
+        "bytes": 366,
+        "sha256": "541672aec237238b2e32d064b63dda72e9065ba675bb24330fb5a3c17f23ea84"
+      }
+    },
+    {
+      "file": "r5/study/run/native/Accent/20261127/official/completion.json",
+      "reason": "host paths in recorded command and runtime metadata",
+      "source": {
+        "bytes": 1168,
+        "sha256": "7888121abe243c626ddf21d146ac88adb51906bd764929b531db8ec60a77263d"
+      },
+      "public": {
+        "bytes": 1089,
+        "sha256": "5a957318870f42bf8e62c9ed6fc3784642b4490eb8adb26ddd0a4be4602479db"
+      }
+    },
+    {
+      "file": "r5/study/run/native/Accent/20261127/official/intake.json",
+      "reason": "host paths in recorded command and runtime metadata",
+      "source": {
+        "bytes": 5481,
+        "sha256": "e25e378507291e6b90a3b46108259ee62cb7a95932ed5026977822d9b022c16f"
+      },
+      "public": {
+        "bytes": 5129,
+        "sha256": "459cff6cde9d3798c49a73f57623ee3ea8efaef297e7b17d247b8f1b19f967d7"
+      }
+    },
+    {
+      "file": "r5/study/run/native/Accent/20261127/official/process.json",
+      "reason": "host paths in recorded command and runtime metadata",
+      "source": {
+        "bytes": 588,
+        "sha256": "0d2d655774c272ca74d6397fbfa978ec6c281a818388c571fdcd0485ab1a387c"
+      },
+      "public": {
+        "bytes": 372,
+        "sha256": "bf6da2afc2e9d4ca8b20ce543c21bb5e130faefa8713833c5e107f5721163abc"
+      }
+    },
+    {
+      "file": "r5/study/run/native/Accent/20261128/control/completion.json",
+      "reason": "host paths in recorded command and runtime metadata",
+      "source": {
+        "bytes": 1168,
+        "sha256": "ac205eb861f72c7f6fdd359e7e1f732d2c93b4884e58125b8d093768704d10a3"
+      },
+      "public": {
+        "bytes": 1089,
+        "sha256": "6b98a3811c88c6bee22e44f3fa1106d116d844bdb24acdd4b7a4450fce087a5d"
+      }
+    },
+    {
+      "file": "r5/study/run/native/Accent/20261128/control/intake.json",
+      "reason": "host paths in recorded command and runtime metadata",
+      "source": {
+        "bytes": 5502,
+        "sha256": "1f1e61bbaed3000d7c44436720276c3d5d926a3023646751946abda7ddbce769"
+      },
+      "public": {
+        "bytes": 5118,
+        "sha256": "deee65412f3c0bd8d77b46cd0ea71256560e01ca933fc46c1e0f1d300895c9fb"
+      }
+    },
+    {
+      "file": "r5/study/run/native/Accent/20261128/control/process.json",
+      "reason": "host paths in recorded command and runtime metadata",
+      "source": {
+        "bytes": 586,
+        "sha256": "f5dc8244e2e7e766802240c558e5ec1fa8b5cf50d9b08fe16f86b512dd3dab32"
+      },
+      "public": {
+        "bytes": 370,
+        "sha256": "3b29b45670c62e26a083db01666fd76f590907b67c006e2646d7a4675889b7a5"
+      }
+    },
+    {
+      "file": "r5/study/run/native/Accent/20261128/guard/completion.json",
+      "reason": "host paths in recorded command and runtime metadata",
+      "source": {
+        "bytes": 1168,
+        "sha256": "cb3aee12dc81237a0123a0dd518d9c18fac526ece4911385a0160f94c06d672b"
+      },
+      "public": {
+        "bytes": 1089,
+        "sha256": "9f30e3fea94a1df76105ae8fa85297a19720f48990e5de331791af106d68e79d"
+      }
+    },
+    {
+      "file": "r5/study/run/native/Accent/20261128/guard/intake.json",
+      "reason": "host paths in recorded command and runtime metadata",
+      "source": {
+        "bytes": 5496,
+        "sha256": "76a764b3e5f91bd3a3adf618e0f630b1ec25e70799b4c972b3bd17bd0a091760"
+      },
+      "public": {
+        "bytes": 5112,
+        "sha256": "a7c31defeaf2cb4bc944be28e2f22db63ac83fb812a28b6f5c9107bbb9903f80"
+      }
+    },
+    {
+      "file": "r5/study/run/native/Accent/20261128/guard/process.json",
+      "reason": "host paths in recorded command and runtime metadata",
+      "source": {
+        "bytes": 582,
+        "sha256": "91675c27b6a8b624291a7c288216afed7ad28aa967d40e4eb29510c1a287b3fb"
+      },
+      "public": {
+        "bytes": 366,
+        "sha256": "04453e73f759aa73b3eb2f360f265d544c41628647821b438943aaeb12d9d059"
+      }
+    },
+    {
+      "file": "r5/study/run/native/Accent/20261128/official/completion.json",
+      "reason": "host paths in recorded command and runtime metadata",
+      "source": {
+        "bytes": 1168,
+        "sha256": "7ecce0e506baeb1ee1d9711d60906b715f9d487365b9fdae2906516b30b3a4b7"
+      },
+      "public": {
+        "bytes": 1089,
+        "sha256": "cf87bf9a171aff9c19c7a9b3b176d25192b9efab48b7bc6371e9b87a55e1a564"
+      }
+    },
+    {
+      "file": "r5/study/run/native/Accent/20261128/official/intake.json",
+      "reason": "host paths in recorded command and runtime metadata",
+      "source": {
+        "bytes": 5481,
+        "sha256": "c7143c9db98bf526ed137e11093be0c1d4c9a1f3075b94b131853b1cc061ba6e"
+      },
+      "public": {
+        "bytes": 5129,
+        "sha256": "4a4681bdca4370d6bc52b1202c5d5d7a384284e056b8797044148a275211a339"
+      }
+    },
+    {
+      "file": "r5/study/run/native/Accent/20261128/official/process.json",
+      "reason": "host paths in recorded command and runtime metadata",
+      "source": {
+        "bytes": 588,
+        "sha256": "93630abbe707967eaa0188b29208001c091d62eb548e7ffd3e658caf07205a40"
+      },
+      "public": {
+        "bytes": 372,
+        "sha256": "47afa82a90b55c365632cdb650b07104461d8eabaf16fd62a4a34c6f0b68c1d4"
+      }
+    },
+    {
+      "file": "r5/study/run/native/Robot/20261124/control/completion.json",
+      "reason": "host paths in recorded command and runtime metadata",
+      "source": {
+        "bytes": 1168,
+        "sha256": "1f4b9f7d5586319baa9d75bd3e516320536b3ba0c6238cdb770da7efc67dd20e"
+      },
+      "public": {
+        "bytes": 1089,
+        "sha256": "cb2fc166db5744ce85d2ade737b9931498ce91a2ecadbe0f4bf522e459da685d"
+      }
+    },
+    {
+      "file": "r5/study/run/native/Robot/20261124/control/intake.json",
+      "reason": "host paths in recorded command and runtime metadata",
+      "source": {
+        "bytes": 5505,
+        "sha256": "35875a5f4c714cf90a8681124ae42e0edbcc38ec308905a1be807f3f2a3fcc7c"
+      },
+      "public": {
+        "bytes": 5121,
+        "sha256": "74ec4bb9161eb33ea4685fa2007120b9e731d61a5b7a6c51c6eb2486f4c5b257"
+      }
+    },
+    {
+      "file": "r5/study/run/native/Robot/20261124/control/process.json",
+      "reason": "host paths in recorded command and runtime metadata",
+      "source": {
+        "bytes": 583,
+        "sha256": "40aa20fac22c53b2f156264ab716dd1a4bae1f865c291e50e6d264148d46b1e0"
+      },
+      "public": {
+        "bytes": 367,
+        "sha256": "faba16a17a6e320a0e52893a44f8438452b698e0b8d3836a1cf5cdee8720e919"
+      }
+    },
+    {
+      "file": "r5/study/run/native/Robot/20261124/guard/completion.json",
+      "reason": "host paths in recorded command and runtime metadata",
+      "source": {
+        "bytes": 1168,
+        "sha256": "3184488d7da6c3ab8b805c24f4a344cd683d02a3dba3d5f3605ca246bef5e949"
+      },
+      "public": {
+        "bytes": 1089,
+        "sha256": "95f51816c73912f53a93a2b07344705bf4dda3b0aeb815515b5e04f2dd97af39"
+      }
+    },
+    {
+      "file": "r5/study/run/native/Robot/20261124/guard/intake.json",
+      "reason": "host paths in recorded command and runtime metadata",
+      "source": {
+        "bytes": 5499,
+        "sha256": "d88ce300b7e53471035f3c19f6fcd94c899c172773483e1457d58057a56ac820"
+      },
+      "public": {
+        "bytes": 5115,
+        "sha256": "ec01327c796c01b03d0b4868381ad8723c386f2112abace3473d24a84c082977"
+      }
+    },
+    {
+      "file": "r5/study/run/native/Robot/20261124/guard/process.json",
+      "reason": "host paths in recorded command and runtime metadata",
+      "source": {
+        "bytes": 579,
+        "sha256": "3c78bc66095bb789b48db4f5e1f1d3329dad6c47c637024f5713c2473e209515"
+      },
+      "public": {
+        "bytes": 363,
+        "sha256": "2de64284815f5f9b17fe21905003a970158fc075514332b72baf4c92e66cee9a"
+      }
+    },
+    {
+      "file": "r5/study/run/native/Robot/20261124/official/completion.json",
+      "reason": "host paths in recorded command and runtime metadata",
+      "source": {
+        "bytes": 1168,
+        "sha256": "964c60f78278954f67a7adfc39dd170e7afe302375d7d5288beedf1dae6c19da"
+      },
+      "public": {
+        "bytes": 1089,
+        "sha256": "0e9650f0d1f7c2f1ba6822366cc65afdf4aaa920126b0f6739caa983a8137354"
+      }
+    },
+    {
+      "file": "r5/study/run/native/Robot/20261124/official/intake.json",
+      "reason": "host paths in recorded command and runtime metadata",
+      "source": {
+        "bytes": 5484,
+        "sha256": "dda8fefe73b52d680e0c6246e6f49dceafcff83d6ae03310ceeccf839916eed1"
+      },
+      "public": {
+        "bytes": 5132,
+        "sha256": "b9fe438a8493e09ae5506df5149acec6004f062acad661ccaf11b12926089257"
+      }
+    },
+    {
+      "file": "r5/study/run/native/Robot/20261124/official/process.json",
+      "reason": "host paths in recorded command and runtime metadata",
+      "source": {
+        "bytes": 585,
+        "sha256": "52de730d33f229195d31336bbe6a30bbc488c70e935051b025e0b6110fa9fbe8"
+      },
+      "public": {
+        "bytes": 369,
+        "sha256": "72c5591d47dc2482f78ba9af7c79fb10822459489b9d45cc3687d92f3d503737"
+      }
+    },
+    {
+      "file": "r5/study/run/native/Robot/20261125/control/completion.json",
+      "reason": "host paths in recorded command and runtime metadata",
+      "source": {
+        "bytes": 1168,
+        "sha256": "f5614a0020e61d1454bdce13a273f796c93242150e7644d857a963f316848151"
+      },
+      "public": {
+        "bytes": 1089,
+        "sha256": "96646dc570772fc89c2d30a9693c16904f09dfe3418716eaebdf283cd8ec4987"
+      }
+    },
+    {
+      "file": "r5/study/run/native/Robot/20261125/control/intake.json",
+      "reason": "host paths in recorded command and runtime metadata",
+      "source": {
+        "bytes": 5505,
+        "sha256": "e92d0c7a7de429a5d7be8365333b1acf078c68d11146e94aeb399334a24dbd5d"
+      },
+      "public": {
+        "bytes": 5121,
+        "sha256": "b9fd66d8aa7adbe09beaa7d8142e054c1bd82d6b1793e9acb8ce821da86766cd"
+      }
+    },
+    {
+      "file": "r5/study/run/native/Robot/20261125/control/process.json",
+      "reason": "host paths in recorded command and runtime metadata",
+      "source": {
+        "bytes": 583,
+        "sha256": "5a57230447f201b4995b9c923e947e2ab2e6f6e64260b92fea512c4ef2817d29"
+      },
+      "public": {
+        "bytes": 367,
+        "sha256": "d80d6bd95061bd4dbc54b4880c45b0a60b978debfb1c2c2c87897ba12d252c7c"
+      }
+    },
+    {
+      "file": "r5/study/run/native/Robot/20261125/guard/completion.json",
+      "reason": "host paths in recorded command and runtime metadata",
+      "source": {
+        "bytes": 1168,
+        "sha256": "9bba7590742ec05da77569f61f14f598b042b442fe5455c0ad27456d82d99e8d"
+      },
+      "public": {
+        "bytes": 1089,
+        "sha256": "303c780b24d9c8f2aecfaef8fb61e8ec1d210a602364e806fec8f04f41d08a31"
+      }
+    },
+    {
+      "file": "r5/study/run/native/Robot/20261125/guard/intake.json",
+      "reason": "host paths in recorded command and runtime metadata",
+      "source": {
+        "bytes": 5499,
+        "sha256": "cee8f7c465b442e689c4440f77919b5543761531b62ec48948e5eeafb0c22819"
+      },
+      "public": {
+        "bytes": 5115,
+        "sha256": "4192d0c7502062b0d6375af53734b37294cf1f2c66d86660b848435d18f5afde"
+      }
+    },
+    {
+      "file": "r5/study/run/native/Robot/20261125/guard/process.json",
+      "reason": "host paths in recorded command and runtime metadata",
+      "source": {
+        "bytes": 579,
+        "sha256": "ce9a30b8aa713824e874e4fb121c7a093fb4a62221147b29bfdafab86c0daa3d"
+      },
+      "public": {
+        "bytes": 363,
+        "sha256": "b9a937d410854a7344d8740187cf9a35044c2560cf6f64a8dabb9c96119fed0b"
+      }
+    },
+    {
+      "file": "r5/study/run/native/Robot/20261125/official/completion.json",
+      "reason": "host paths in recorded command and runtime metadata",
+      "source": {
+        "bytes": 1168,
+        "sha256": "60d8113e5b8696a89dc47021b2e5e3b52ee5023d8e8723ccebdd35456762072e"
+      },
+      "public": {
+        "bytes": 1089,
+        "sha256": "092a2c5f52ab5d92d1fe190116ac724722654dc29144027004b06ec5cdc90ccf"
+      }
+    },
+    {
+      "file": "r5/study/run/native/Robot/20261125/official/intake.json",
+      "reason": "host paths in recorded command and runtime metadata",
+      "source": {
+        "bytes": 5484,
+        "sha256": "48d7c4d232eb0e79b76e5b9b1b997bd8b40ea32da8af5784f61b2e39ee1c5858"
+      },
+      "public": {
+        "bytes": 5132,
+        "sha256": "caa417bdd837a9ea21746ebe2e860e9ff9b4330f2ea019f4eedfb543d6dfd1cc"
+      }
+    },
+    {
+      "file": "r5/study/run/native/Robot/20261125/official/process.json",
+      "reason": "host paths in recorded command and runtime metadata",
+      "source": {
+        "bytes": 585,
+        "sha256": "6c44e0dcbae115425846efc3e0dea74bd8b47a2f0a9d2d7510986a2fe9dfb32c"
+      },
+      "public": {
+        "bytes": 369,
+        "sha256": "cf8578b8dc7a65748f34129be5de1cca1fbbbe60208f4488035adfac56c30baf"
+      }
+    },
+    {
+      "file": "r5/study/run/native/Robot/20261126/control/completion.json",
+      "reason": "host paths in recorded command and runtime metadata",
+      "source": {
+        "bytes": 1168,
+        "sha256": "865e3f4290d78508ada8aa815be0e375072144b9e4cd15c4a3755145de905fd1"
+      },
+      "public": {
+        "bytes": 1089,
+        "sha256": "c0e1a98b1c30d1151fca33f91cb90efc7f56d8156204becdaa9c9958c716fd10"
+      }
+    },
+    {
+      "file": "r5/study/run/native/Robot/20261126/control/intake.json",
+      "reason": "host paths in recorded command and runtime metadata",
+      "source": {
+        "bytes": 5505,
+        "sha256": "6832e58cad1511554b9b4dec2ed1a1f6f1a310a4feaac79275614d84943988a9"
+      },
+      "public": {
+        "bytes": 5121,
+        "sha256": "bcf7bb8d00d0ee4b07a2ecee7470c399329a27e2fb10e6a1a8d6ec1ce7ebbe58"
+      }
+    },
+    {
+      "file": "r5/study/run/native/Robot/20261126/control/process.json",
+      "reason": "host paths in recorded command and runtime metadata",
+      "source": {
+        "bytes": 583,
+        "sha256": "8ce7a94cfd523b13081a08703f802fee5cff5aba6b3c0cdfe1436f771e1fdfe3"
+      },
+      "public": {
+        "bytes": 367,
+        "sha256": "4773f463bc10e1e4a07b531acb91357ce42949d05f0ceacfdbbe49e597225c76"
+      }
+    },
+    {
+      "file": "r5/study/run/native/Robot/20261126/guard/completion.json",
+      "reason": "host paths in recorded command and runtime metadata",
+      "source": {
+        "bytes": 1168,
+        "sha256": "3cdbcdb2e9072fc490df24f45801df0d059c23649321c84e110d3c4448732787"
+      },
+      "public": {
+        "bytes": 1089,
+        "sha256": "2c14972078fade4f034972335ff0285e9dcac0da685e72abb9fd2f5a3deea233"
+      }
+    },
+    {
+      "file": "r5/study/run/native/Robot/20261126/guard/intake.json",
+      "reason": "host paths in recorded command and runtime metadata",
+      "source": {
+        "bytes": 5499,
+        "sha256": "bb214c05e8c66d6903d90969ebc6b45f2a4f8d494a71680e961dd1d02e5ad084"
+      },
+      "public": {
+        "bytes": 5115,
+        "sha256": "016137a49e8a09ebf579c6feeef6f4554f72fdc0ad00af7c4dd3489ea96a990d"
+      }
+    },
+    {
+      "file": "r5/study/run/native/Robot/20261126/guard/process.json",
+      "reason": "host paths in recorded command and runtime metadata",
+      "source": {
+        "bytes": 579,
+        "sha256": "1b8febbd57ae081df36e61ce35fb6ae0f0a0a95f2d228e532bb64098088e19c4"
+      },
+      "public": {
+        "bytes": 363,
+        "sha256": "ebaceb0a00fb17233c8318637754255ac7eb8a31a289fc1ee08c438d0689a720"
+      }
+    },
+    {
+      "file": "r5/study/run/native/Robot/20261126/official/completion.json",
+      "reason": "host paths in recorded command and runtime metadata",
+      "source": {
+        "bytes": 1168,
+        "sha256": "77b70b9ae460d07c6f4696160ab8656240f501ac5ab7ebee29aa425661279b4a"
+      },
+      "public": {
+        "bytes": 1089,
+        "sha256": "34938b358069ba05dd02558f616bcbb35a03023cc76b9d90466d4360053ac687"
+      }
+    },
+    {
+      "file": "r5/study/run/native/Robot/20261126/official/intake.json",
+      "reason": "host paths in recorded command and runtime metadata",
+      "source": {
+        "bytes": 5484,
+        "sha256": "542e491cea4c2f53354903513b84e7a10a6d40842dad8417cb05a925e3655048"
+      },
+      "public": {
+        "bytes": 5132,
+        "sha256": "a2f878a7c1eef5ebe79bd9c6d96844c34468775c8d9d1549ffa94b074cf99af5"
+      }
+    },
+    {
+      "file": "r5/study/run/native/Robot/20261126/official/process.json",
+      "reason": "host paths in recorded command and runtime metadata",
+      "source": {
+        "bytes": 585,
+        "sha256": "56a96bf84b73b5a5e9620bc94513f3099263883efef0cbd44833069ab1486b77"
+      },
+      "public": {
+        "bytes": 369,
+        "sha256": "3b2d3177da0611393f4809f1fb19a53c9d3fcdc5aa8273b2cea70a3054e76b53"
+      }
+    },
+    {
+      "file": "r5/study/run/native/Robot/20261127/control/completion.json",
+      "reason": "host paths in recorded command and runtime metadata",
+      "source": {
+        "bytes": 1168,
+        "sha256": "2e03f9e7ed43d8b95242abaea9953cc63d62df1f725fd96d0a215be6c63d1df0"
+      },
+      "public": {
+        "bytes": 1089,
+        "sha256": "f39e4b51e14193e4db523c0379adc911d0ca8cf64daa6368416024bd61695b63"
+      }
+    },
+    {
+      "file": "r5/study/run/native/Robot/20261127/control/intake.json",
+      "reason": "host paths in recorded command and runtime metadata",
+      "source": {
+        "bytes": 5505,
+        "sha256": "8be7d6a911052aee55292edbc8fccb973541b89c5b64751b0893999a297b2d63"
+      },
+      "public": {
+        "bytes": 5121,
+        "sha256": "ca2344b4751e2ccd258390dd41a8e0d63aef225abc91efd5f4cf9a78c13820cd"
+      }
+    },
+    {
+      "file": "r5/study/run/native/Robot/20261127/control/process.json",
+      "reason": "host paths in recorded command and runtime metadata",
+      "source": {
+        "bytes": 583,
+        "sha256": "4de35a4ddd3e0d36716b56d0c79549eb583af1e924f74719a680bd5c0516e1f1"
+      },
+      "public": {
+        "bytes": 367,
+        "sha256": "9f22e61f6545f4b464b0203b87d0a61d7790f6039a98a679eebde721d3a3de30"
+      }
+    },
+    {
+      "file": "r5/study/run/native/Robot/20261127/guard/completion.json",
+      "reason": "host paths in recorded command and runtime metadata",
+      "source": {
+        "bytes": 1168,
+        "sha256": "2a8a1f1c0c7ad25a17d5e8ad45567ce0ebe76d5d6f1a479221a81569cafaf494"
+      },
+      "public": {
+        "bytes": 1089,
+        "sha256": "ee3f2f2820611f60a9f9184a510e212f7bfe4f2df8544fc9995caa2f7555c77c"
+      }
+    },
+    {
+      "file": "r5/study/run/native/Robot/20261127/guard/intake.json",
+      "reason": "host paths in recorded command and runtime metadata",
+      "source": {
+        "bytes": 5499,
+        "sha256": "7921e785f81f6475151d38236d43127892a73628114987a52522f32f0ee56bd7"
+      },
+      "public": {
+        "bytes": 5115,
+        "sha256": "e664c73a6a36341930c9bbf0806092c99bd0e09f71c3fe306cf08bfd41485619"
+      }
+    },
+    {
+      "file": "r5/study/run/native/Robot/20261127/guard/process.json",
+      "reason": "host paths in recorded command and runtime metadata",
+      "source": {
+        "bytes": 579,
+        "sha256": "6c3d0560aeeae7e8e9c6e86911df30b845362f8e7dbc6a61cdd5694b515947fe"
+      },
+      "public": {
+        "bytes": 363,
+        "sha256": "98ec76483407373677db7c44a99d0a1a4f21d0fe8ef2e2e1fb8707b2a6c69bee"
+      }
+    },
+    {
+      "file": "r5/study/run/native/Robot/20261127/official/completion.json",
+      "reason": "host paths in recorded command and runtime metadata",
+      "source": {
+        "bytes": 1168,
+        "sha256": "b081087de8e8130c3999295ddae4683853fb6c2dbbb6eb0d04baeedeea0b15b7"
+      },
+      "public": {
+        "bytes": 1089,
+        "sha256": "978f46cba9f2e8dd8624973ff615f542098faf738d2292f8639e9e264ff73f61"
+      }
+    },
+    {
+      "file": "r5/study/run/native/Robot/20261127/official/intake.json",
+      "reason": "host paths in recorded command and runtime metadata",
+      "source": {
+        "bytes": 5484,
+        "sha256": "74669e7be441b6493417863e6e35ca4d7bd61ffeff050cbfc3235b033502587a"
+      },
+      "public": {
+        "bytes": 5132,
+        "sha256": "dd07d7f33ce5248de56bc082780dc2271ec0396e10d44e5cd886ded096b61578"
+      }
+    },
+    {
+      "file": "r5/study/run/native/Robot/20261127/official/process.json",
+      "reason": "host paths in recorded command and runtime metadata",
+      "source": {
+        "bytes": 585,
+        "sha256": "9c81cbcb5c464fb584e729323484bfad6e4e18dff5194d1651e0d970441b89db"
+      },
+      "public": {
+        "bytes": 369,
+        "sha256": "3e1c55e266dc87620dcc7710b97b2615a4c215356cd349b32f6ebe3244e48f9c"
+      }
+    },
+    {
+      "file": "r5/study/run/native/Robot/20261128/control/completion.json",
+      "reason": "host paths in recorded command and runtime metadata",
+      "source": {
+        "bytes": 1168,
+        "sha256": "2bb8318751a12c3fcea7849459e485b4539ba74534d2fdb1fd9f5ad940cdf1f3"
+      },
+      "public": {
+        "bytes": 1089,
+        "sha256": "05bad72bcb0ac0fe1ed7158524ec82f5e101a6596af3532e4272ee2259b22e6d"
+      }
+    },
+    {
+      "file": "r5/study/run/native/Robot/20261128/control/intake.json",
+      "reason": "host paths in recorded command and runtime metadata",
+      "source": {
+        "bytes": 5505,
+        "sha256": "9f262e79c0e4ed3984073caade4b9258b8f9f7d780b7440d705dfe095ba2810c"
+      },
+      "public": {
+        "bytes": 5121,
+        "sha256": "222e0db8cea5d44318abc8f67eb400bbed0027855dd333071b96615c488e66ce"
+      }
+    },
+    {
+      "file": "r5/study/run/native/Robot/20261128/control/process.json",
+      "reason": "host paths in recorded command and runtime metadata",
+      "source": {
+        "bytes": 583,
+        "sha256": "f0ec23ed7a20fb780822559ba00725826dcddd3ba2fb9d5151463c708ae66005"
+      },
+      "public": {
+        "bytes": 367,
+        "sha256": "502d6db0c4d68af911a9a3d67cfdfd644dc4062e461f88d87bf22372a1d70c3b"
+      }
+    },
+    {
+      "file": "r5/study/run/native/Robot/20261128/guard/completion.json",
+      "reason": "host paths in recorded command and runtime metadata",
+      "source": {
+        "bytes": 1168,
+        "sha256": "625d23a7ff4f0dc0d05f7a91188fbb4957c5d3b9d3d2d011b7e4175f84d379f0"
+      },
+      "public": {
+        "bytes": 1089,
+        "sha256": "6fe9e0480726ae5252cdb8212f7265f2b77aacf9b8c57e4ab89757677abbc0fb"
+      }
+    },
+    {
+      "file": "r5/study/run/native/Robot/20261128/guard/intake.json",
+      "reason": "host paths in recorded command and runtime metadata",
+      "source": {
+        "bytes": 5499,
+        "sha256": "d8f16e05d01350da5143f81ee6a74597d3ff95cfb94cc318e740e26afa784a8c"
+      },
+      "public": {
+        "bytes": 5115,
+        "sha256": "2455ba406a5f5ecf6f4ca63220882000a66228d132b3f0405df0d23422ab2d92"
+      }
+    },
+    {
+      "file": "r5/study/run/native/Robot/20261128/guard/process.json",
+      "reason": "host paths in recorded command and runtime metadata",
+      "source": {
+        "bytes": 579,
+        "sha256": "fd8c4f35ef06ffddda62de41e8e584a7b95d50cc2043f74010411c8e8402d951"
+      },
+      "public": {
+        "bytes": 363,
+        "sha256": "978b454251fe5a228111043e0d6c8b0927e35289525073734c19cd2a2576acc7"
+      }
+    },
+    {
+      "file": "r5/study/run/native/Robot/20261128/official/completion.json",
+      "reason": "host paths in recorded command and runtime metadata",
+      "source": {
+        "bytes": 1168,
+        "sha256": "f028ca66e2c9a943a82271b57e0b8ba7b18986fb5878833271da00a3e3f1a6db"
+      },
+      "public": {
+        "bytes": 1089,
+        "sha256": "c044ea62663f33d274e936e7d482cc0d670cb512c00465ce5ed93debfb64373c"
+      }
+    },
+    {
+      "file": "r5/study/run/native/Robot/20261128/official/intake.json",
+      "reason": "host paths in recorded command and runtime metadata",
+      "source": {
+        "bytes": 5484,
+        "sha256": "0282807d1475a7fb318d90f9b5150dc00ea7566955d0e2beb5ee5074bb7a61d7"
+      },
+      "public": {
+        "bytes": 5132,
+        "sha256": "4e3d5b11a6afa80e1afd9fd73097f6b32608c2cd7abc5dd331d48cc901a8a9f6"
+      }
+    },
+    {
+      "file": "r5/study/run/native/Robot/20261128/official/process.json",
+      "reason": "host paths in recorded command and runtime metadata",
+      "source": {
+        "bytes": 585,
+        "sha256": "652b7bf06f286bbeb40f13b722f803f54e0960ef0ca0106c2506ea3c7f3985c9"
+      },
+      "public": {
+        "bytes": 369,
+        "sha256": "699040ee600bc7d0ac688c9769eda20831b080e1496b69a0c3323dfa35c2740f"
+      }
+    },
+    {
+      "file": "r5/study/run/native/WiFi/20261124/control/completion.json",
+      "reason": "host paths in recorded command and runtime metadata",
+      "source": {
+        "bytes": 1168,
+        "sha256": "a477c3d3424ca7165853e39bff4c123730b55a11cd0c59c90fc8962eedd7824a"
+      },
+      "public": {
+        "bytes": 1089,
+        "sha256": "9d30ba93d286a18a89d7f56ba1fdeb0bd606fc971633c2aa1fd287321ff6d630"
+      }
+    },
+    {
+      "file": "r5/study/run/native/WiFi/20261124/control/intake.json",
+      "reason": "host paths in recorded command and runtime metadata",
+      "source": {
+        "bytes": 5486,
+        "sha256": "5768b2293aeb565271819187dc66c8830c2e04ee459d4bf903232fe79ade4675"
+      },
+      "public": {
+        "bytes": 5102,
+        "sha256": "4012b8ccf70ea78d71239363fc64b8246b9aa400e93698e775399f41898102fc"
+      }
+    },
+    {
+      "file": "r5/study/run/native/WiFi/20261124/control/process.json",
+      "reason": "host paths in recorded command and runtime metadata",
+      "source": {
+        "bytes": 580,
+        "sha256": "428b4b6987263df16afa746185e5ff26d28851fb65d28f5f9c4b86709c7357fd"
+      },
+      "public": {
+        "bytes": 364,
+        "sha256": "91d2c259f28bf6484cedb9ab1dd9e978cfa20ee2733cb8bc5339f6de777cff3f"
+      }
+    },
+    {
+      "file": "r5/study/run/native/WiFi/20261124/guard/completion.json",
+      "reason": "host paths in recorded command and runtime metadata",
+      "source": {
+        "bytes": 1168,
+        "sha256": "5d6c947d0e22ab700a1ff8f648104bd27510eef72fcbcdc60e604b77dfccdb37"
+      },
+      "public": {
+        "bytes": 1089,
+        "sha256": "f5b1f20551cc5c0fe3d22114ac967dcf1b8ffcefdc9505133c4a2e908e8e780f"
+      }
+    },
+    {
+      "file": "r5/study/run/native/WiFi/20261124/guard/intake.json",
+      "reason": "host paths in recorded command and runtime metadata",
+      "source": {
+        "bytes": 5480,
+        "sha256": "01c2454472754fdd6fbb8be37b46fdab28d4a461accceb166e8e20b8636acdff"
+      },
+      "public": {
+        "bytes": 5096,
+        "sha256": "81062855c08c611555d2b572c4278261961b8c17f1f80ae4a0267100047e7bd8"
+      }
+    },
+    {
+      "file": "r5/study/run/native/WiFi/20261124/guard/process.json",
+      "reason": "host paths in recorded command and runtime metadata",
+      "source": {
+        "bytes": 576,
+        "sha256": "71cce72b3039eec3954d06aa95d5a91de94b7910ce066b2b46608b925c323e22"
+      },
+      "public": {
+        "bytes": 360,
+        "sha256": "b65601e7040c5d96b1b3a5a91b99ee3f4eb902772d07e79a5d7bc99ae2a59348"
+      }
+    },
+    {
+      "file": "r5/study/run/native/WiFi/20261124/official/completion.json",
+      "reason": "host paths in recorded command and runtime metadata",
+      "source": {
+        "bytes": 1168,
+        "sha256": "91b8d401c4518b53ffe95986219d63fb72cc30ec59d419d1bc98abb71d5c6950"
+      },
+      "public": {
+        "bytes": 1089,
+        "sha256": "54b41cb1619fae7fc55e5561aa4d684a2d993a7b59780853c171a3fe9de88c24"
+      }
+    },
+    {
+      "file": "r5/study/run/native/WiFi/20261124/official/intake.json",
+      "reason": "host paths in recorded command and runtime metadata",
+      "source": {
+        "bytes": 5465,
+        "sha256": "8839469c319e4b511e02eb1972f2db8bb46bfd952b1cbbabe9a5e93a9c5bbe9e"
+      },
+      "public": {
+        "bytes": 5113,
+        "sha256": "50e8098e0c2f1927a546ecda8a9d7f6ae8d92280c2c95af3f4fa9b53553fc06f"
+      }
+    },
+    {
+      "file": "r5/study/run/native/WiFi/20261124/official/process.json",
+      "reason": "host paths in recorded command and runtime metadata",
+      "source": {
+        "bytes": 582,
+        "sha256": "8ecaae37ba77745ff38da440f1568641c2aaa33c8c1c5195729065bb7d9ba677"
+      },
+      "public": {
+        "bytes": 366,
+        "sha256": "783d7d63404a69e2adb0f7aeeb25bb35c6b5ff4cf461cd7a0f42f7930d30757f"
+      }
+    },
+    {
+      "file": "r5/study/run/native/WiFi/20261125/control/completion.json",
+      "reason": "host paths in recorded command and runtime metadata",
+      "source": {
+        "bytes": 1168,
+        "sha256": "94ca1dfd399c7d54d4e6b8a042d6b5bb08884cb1880647db914b2589996e19ca"
+      },
+      "public": {
+        "bytes": 1089,
+        "sha256": "337f59f93f66e8ee4ebc03d9127beec0196f562487a11a542365ae697816d7b1"
+      }
+    },
+    {
+      "file": "r5/study/run/native/WiFi/20261125/control/intake.json",
+      "reason": "host paths in recorded command and runtime metadata",
+      "source": {
+        "bytes": 5486,
+        "sha256": "255fc7837c23acb570062adc441264fa5fef94f10a9dfe03f89e7d68f8c6482e"
+      },
+      "public": {
+        "bytes": 5102,
+        "sha256": "85f02d75a23cd714fd18a12f944e5d6a9316992316b376de5aa15d08669f837c"
+      }
+    },
+    {
+      "file": "r5/study/run/native/WiFi/20261125/control/process.json",
+      "reason": "host paths in recorded command and runtime metadata",
+      "source": {
+        "bytes": 580,
+        "sha256": "268a2e2d9fefad504fe169e0d09d9c03f34863ecd95cc938fbae9416901f0bf0"
+      },
+      "public": {
+        "bytes": 364,
+        "sha256": "33a4cf3516f6ff8e399b72886148f9a4d98fb8e720bb37d42f314cedcf8ebc6e"
+      }
+    },
+    {
+      "file": "r5/study/run/native/WiFi/20261125/guard/completion.json",
+      "reason": "host paths in recorded command and runtime metadata",
+      "source": {
+        "bytes": 1168,
+        "sha256": "cdddf806de3dafe63d8522a7e0f9686c21aa64efeedc79dbb3dfb4f12f952e77"
+      },
+      "public": {
+        "bytes": 1089,
+        "sha256": "331bf35b94ffd6c4c5c8e22a78cd3e66e55750be9a2d931dbab13eaf48beacbe"
+      }
+    },
+    {
+      "file": "r5/study/run/native/WiFi/20261125/guard/intake.json",
+      "reason": "host paths in recorded command and runtime metadata",
+      "source": {
+        "bytes": 5480,
+        "sha256": "abe5d822e8172c03e6007d0379c965acdf03050e6cb1059803fbac1ce78b8b3a"
+      },
+      "public": {
+        "bytes": 5096,
+        "sha256": "b2206ac18a7fbdab46f0242e1583277312031cacdc145a1efda8874d3fcf313a"
+      }
+    },
+    {
+      "file": "r5/study/run/native/WiFi/20261125/guard/process.json",
+      "reason": "host paths in recorded command and runtime metadata",
+      "source": {
+        "bytes": 576,
+        "sha256": "1d25b48903be440801730fd250162cbfdae92dee1b3244ffbcf6a31ed1bbf6b6"
+      },
+      "public": {
+        "bytes": 360,
+        "sha256": "7d552c017f30d7e9a7253c18f006ba787fce0b4c6717bd035a29d98673decfd0"
+      }
+    },
+    {
+      "file": "r5/study/run/native/WiFi/20261125/official/completion.json",
+      "reason": "host paths in recorded command and runtime metadata",
+      "source": {
+        "bytes": 1168,
+        "sha256": "af3e5ce7853eae712fba7f001f7de9b559ba502f36d0be4caff89a32cf3e81e5"
+      },
+      "public": {
+        "bytes": 1089,
+        "sha256": "e3123dc4760eac82e4b58277cd6c634a11ebea9e9f5963a3212c8606d1c0e207"
+      }
+    },
+    {
+      "file": "r5/study/run/native/WiFi/20261125/official/intake.json",
+      "reason": "host paths in recorded command and runtime metadata",
+      "source": {
+        "bytes": 5465,
+        "sha256": "b7ab1436bf758ba35a7362da07011ffc84cf7370071864fd17e69cee5f5c4dde"
+      },
+      "public": {
+        "bytes": 5113,
+        "sha256": "3fa6a6208c7607cc3ea3b95c013e2cb34183d1b0811bd4aca3924566f5a7e8a4"
+      }
+    },
+    {
+      "file": "r5/study/run/native/WiFi/20261125/official/process.json",
+      "reason": "host paths in recorded command and runtime metadata",
+      "source": {
+        "bytes": 582,
+        "sha256": "a52e2b7907d4e500325c9c891de0adb45f93d342d9a4d991573a541d8dc41670"
+      },
+      "public": {
+        "bytes": 366,
+        "sha256": "bbbf44d93fce36e91ad47800530b0fecffffeb37a3717a95511c1398c7be4e48"
+      }
+    },
+    {
+      "file": "r5/study/run/native/WiFi/20261126/control/completion.json",
+      "reason": "host paths in recorded command and runtime metadata",
+      "source": {
+        "bytes": 1168,
+        "sha256": "d0c00e554dfdbd53b7f1ac5bbfbfcc8b8975775eed7591b634118b994683600c"
+      },
+      "public": {
+        "bytes": 1089,
+        "sha256": "2bb34ea87135521e9a51dd7e7bfab080795a27709378ef333973efc6e14ab21e"
+      }
+    },
+    {
+      "file": "r5/study/run/native/WiFi/20261126/control/intake.json",
+      "reason": "host paths in recorded command and runtime metadata",
+      "source": {
+        "bytes": 5486,
+        "sha256": "2afe291bd4416d9bda64b2856b9ff448cdf5f98ff6d14af7cde5ee696d0f0116"
+      },
+      "public": {
+        "bytes": 5102,
+        "sha256": "ad9f647b652b7e82b5803cf61f616f077746208c2526fe2da49ac9fbf41c7b41"
+      }
+    },
+    {
+      "file": "r5/study/run/native/WiFi/20261126/control/process.json",
+      "reason": "host paths in recorded command and runtime metadata",
+      "source": {
+        "bytes": 580,
+        "sha256": "aff9df85d6d604d714afb4764cb0d9a500487b62e5f97feda4ca18ad7010142a"
+      },
+      "public": {
+        "bytes": 364,
+        "sha256": "9e678189d5b5d46af79788af8698c486fafa7fcf5fbc6a2dda45b26f309fc2b4"
+      }
+    },
+    {
+      "file": "r5/study/run/native/WiFi/20261126/guard/completion.json",
+      "reason": "host paths in recorded command and runtime metadata",
+      "source": {
+        "bytes": 1168,
+        "sha256": "c3d149f6558e397050e485365bc738c17dbed3d83044c19f271c61652def86c4"
+      },
+      "public": {
+        "bytes": 1089,
+        "sha256": "26bf4a6da57df46be333ddaae41104295f72be2bec1085132f6bc3d908d1bd86"
+      }
+    },
+    {
+      "file": "r5/study/run/native/WiFi/20261126/guard/intake.json",
+      "reason": "host paths in recorded command and runtime metadata",
+      "source": {
+        "bytes": 5480,
+        "sha256": "b5e251da92cffab823bc3844e734611e8b016456a9d223d4016583de7ae1f00b"
+      },
+      "public": {
+        "bytes": 5096,
+        "sha256": "534f290ba2feeb343c1aae0e2ec44635b7af13c2a7622687e1a5966a5c0ce581"
+      }
+    },
+    {
+      "file": "r5/study/run/native/WiFi/20261126/guard/process.json",
+      "reason": "host paths in recorded command and runtime metadata",
+      "source": {
+        "bytes": 576,
+        "sha256": "1b0fdbcd42c3ec5f58cef10690738bb810770a0feecb1968dc3f7545cd179e9d"
+      },
+      "public": {
+        "bytes": 360,
+        "sha256": "91cb5ead2a3e5df0e2754ffddffa0ff25f598cda6e4209e7adaf04ca3c82f804"
+      }
+    },
+    {
+      "file": "r5/study/run/native/WiFi/20261126/official/completion.json",
+      "reason": "host paths in recorded command and runtime metadata",
+      "source": {
+        "bytes": 1168,
+        "sha256": "d1ea117dfa779bd253006538a4b632c7e9ff54eaa01de01035e8dc895e95dcb1"
+      },
+      "public": {
+        "bytes": 1089,
+        "sha256": "6da3126e0434c7fc5c1ff70c6727991b357692f81745e98980a11ecd25df510b"
+      }
+    },
+    {
+      "file": "r5/study/run/native/WiFi/20261126/official/intake.json",
+      "reason": "host paths in recorded command and runtime metadata",
+      "source": {
+        "bytes": 5465,
+        "sha256": "3d5447028f28e55b68778424249639aabc416755ddd9539a7ad6a23ca8e26b13"
+      },
+      "public": {
+        "bytes": 5113,
+        "sha256": "90f577a86db270cd1810a09ba82f6d4f7ecb8898366546cfa69630115d3058e2"
+      }
+    },
+    {
+      "file": "r5/study/run/native/WiFi/20261126/official/process.json",
+      "reason": "host paths in recorded command and runtime metadata",
+      "source": {
+        "bytes": 582,
+        "sha256": "f790bcae0c7993c413bdea0077e33b70c91b52baeaf55ea2ea2dc34109001032"
+      },
+      "public": {
+        "bytes": 366,
+        "sha256": "e7e385d174341623c13487e2f180f62bf23af7c14f0c642702e7a54162358eac"
+      }
+    },
+    {
+      "file": "r5/study/run/native/WiFi/20261127/control/completion.json",
+      "reason": "host paths in recorded command and runtime metadata",
+      "source": {
+        "bytes": 1168,
+        "sha256": "50ce9cfdc1843fe1724fa39c0b92f36935c34369b5b6965ceb2f10d17b2004b6"
+      },
+      "public": {
+        "bytes": 1089,
+        "sha256": "e0c303874f3c5eea621a94e466758cb2b8a8269a1a50c7f3ea63548e98eb1243"
+      }
+    },
+    {
+      "file": "r5/study/run/native/WiFi/20261127/control/intake.json",
+      "reason": "host paths in recorded command and runtime metadata",
+      "source": {
+        "bytes": 5486,
+        "sha256": "52aab287d27d070e0987df82a6eb49e392ebaae66465bac2afcc35f3a0ed14ca"
+      },
+      "public": {
+        "bytes": 5102,
+        "sha256": "49f675511e9305df54189200a9f9c24665df8a9113f2580043c3ccf68869241e"
+      }
+    },
+    {
+      "file": "r5/study/run/native/WiFi/20261127/control/process.json",
+      "reason": "host paths in recorded command and runtime metadata",
+      "source": {
+        "bytes": 580,
+        "sha256": "57b0875dd72f4c21befba4bb457903df5e8e088c6ba600033799b5cebe203b0d"
+      },
+      "public": {
+        "bytes": 364,
+        "sha256": "7be9f73734b9eede98454950a80432120032c8eae173ed5a99e8f8497fa4716a"
+      }
+    },
+    {
+      "file": "r5/study/run/native/WiFi/20261127/guard/completion.json",
+      "reason": "host paths in recorded command and runtime metadata",
+      "source": {
+        "bytes": 1168,
+        "sha256": "59bf323a23c6e6e32920c777e849ade49eb93b3379d56e96d5b62bb593faa323"
+      },
+      "public": {
+        "bytes": 1089,
+        "sha256": "d8eb3df5df2784e31bba388a6e1ab77d324c62f2b98145495e4e2b5b39584add"
+      }
+    },
+    {
+      "file": "r5/study/run/native/WiFi/20261127/guard/intake.json",
+      "reason": "host paths in recorded command and runtime metadata",
+      "source": {
+        "bytes": 5480,
+        "sha256": "70f6df8484b277e0c4622bc875182620fb16728613b9ef578695b688506314c2"
+      },
+      "public": {
+        "bytes": 5096,
+        "sha256": "a8d6a07884e0df64b16bfad4ff24a81157e60c9e0722c09232a5647301ff84a2"
+      }
+    },
+    {
+      "file": "r5/study/run/native/WiFi/20261127/guard/process.json",
+      "reason": "host paths in recorded command and runtime metadata",
+      "source": {
+        "bytes": 576,
+        "sha256": "e397e68260cc19f7ea3832b86e63f9feceab4ff592a86c7854f46aa808451665"
+      },
+      "public": {
+        "bytes": 360,
+        "sha256": "2b27c425dda48691f4d8479b6ceebe4bd6ac44ca5f79817953ee357e2d940ca7"
+      }
+    },
+    {
+      "file": "r5/study/run/native/WiFi/20261127/official/completion.json",
+      "reason": "host paths in recorded command and runtime metadata",
+      "source": {
+        "bytes": 1168,
+        "sha256": "75da482c1c28336df6d31156ef728ffdf10bdcd0affbb80ef5983ec262c16b02"
+      },
+      "public": {
+        "bytes": 1089,
+        "sha256": "4affd283b9a9ea319bb405d7d572ca8af36128ea3b7713ca6758d0d3da0546ba"
+      }
+    },
+    {
+      "file": "r5/study/run/native/WiFi/20261127/official/intake.json",
+      "reason": "host paths in recorded command and runtime metadata",
+      "source": {
+        "bytes": 5465,
+        "sha256": "7813afb33688dc65005325bc5f7e9fdd158141c4ce3fbc14e2a7034fbb94baf2"
+      },
+      "public": {
+        "bytes": 5113,
+        "sha256": "c2d20a305d89c06d96e23c847fc61bb2de25acfd8b41b86f93779c303d89e32d"
+      }
+    },
+    {
+      "file": "r5/study/run/native/WiFi/20261127/official/process.json",
+      "reason": "host paths in recorded command and runtime metadata",
+      "source": {
+        "bytes": 582,
+        "sha256": "b65325f24b4aa7681d20ccc20e3114bb2561e7171b416b9c0dbafa09affab302"
+      },
+      "public": {
+        "bytes": 366,
+        "sha256": "c3934ec368a00b9dd3db496da9d16efbb0344cf7c13c3806f020dd3ef392ff47"
+      }
+    },
+    {
+      "file": "r5/study/run/native/WiFi/20261128/control/completion.json",
+      "reason": "host paths in recorded command and runtime metadata",
+      "source": {
+        "bytes": 1168,
+        "sha256": "a45985b9a296a1468265bd1a637f3b8babd4bc73b6d16d5962aa6735a45b06c8"
+      },
+      "public": {
+        "bytes": 1089,
+        "sha256": "659455f24028e884c198906aca53bdac57921bf1ba3cc82ee1dcc5b48994ced7"
+      }
+    },
+    {
+      "file": "r5/study/run/native/WiFi/20261128/control/intake.json",
+      "reason": "host paths in recorded command and runtime metadata",
+      "source": {
+        "bytes": 5486,
+        "sha256": "de1e247f517b05e94099128e3a3b2d6974779de223ce300bc1036f0be687d4f6"
+      },
+      "public": {
+        "bytes": 5102,
+        "sha256": "9246e9965b488490cc145574f1dca8b02edc047aa15de50ac7ea852361cfbbb8"
+      }
+    },
+    {
+      "file": "r5/study/run/native/WiFi/20261128/control/process.json",
+      "reason": "host paths in recorded command and runtime metadata",
+      "source": {
+        "bytes": 580,
+        "sha256": "859dbf9844abcfb60bfec095f6ca4ab7cdb9d508a0494f02e810b969ef8b3a73"
+      },
+      "public": {
+        "bytes": 364,
+        "sha256": "d25b39ba99a4585476aea0ec2b712b493d03ca308700ad525ad2818264580db8"
+      }
+    },
+    {
+      "file": "r5/study/run/native/WiFi/20261128/guard/completion.json",
+      "reason": "host paths in recorded command and runtime metadata",
+      "source": {
+        "bytes": 1168,
+        "sha256": "a0ac67ebe3da1ced54abfaff798561877acf9ac1b3a54fcb3da1e223248e6571"
+      },
+      "public": {
+        "bytes": 1089,
+        "sha256": "249e281e65a45d2d6e4556af1e10aa39e6db4614d32e36ee60f2b2fddd23e626"
+      }
+    },
+    {
+      "file": "r5/study/run/native/WiFi/20261128/guard/intake.json",
+      "reason": "host paths in recorded command and runtime metadata",
+      "source": {
+        "bytes": 5480,
+        "sha256": "51e25dc4ea813bac80e73b7b44d51ff96d0f34145a96ed99d845136660c153fb"
+      },
+      "public": {
+        "bytes": 5096,
+        "sha256": "1b3b5f7f22210aef05251b6d646c682be0b3b4eacc08ffdd15108b1cc726c117"
+      }
+    },
+    {
+      "file": "r5/study/run/native/WiFi/20261128/guard/process.json",
+      "reason": "host paths in recorded command and runtime metadata",
+      "source": {
+        "bytes": 576,
+        "sha256": "adde07aaae58f08da74ecb3b8e337dc3afc6efb929ada7e00110eb2a8c398670"
+      },
+      "public": {
+        "bytes": 360,
+        "sha256": "a751f41c8c78f438a70f6a77e07ae714890769e6b8ae40fc58993ee8df1d0f7a"
+      }
+    },
+    {
+      "file": "r5/study/run/native/WiFi/20261128/official/completion.json",
+      "reason": "host paths in recorded command and runtime metadata",
+      "source": {
+        "bytes": 1168,
+        "sha256": "d1372556120127604756187832f289d27fe1114269d0d99b9be90326a4b92c1c"
+      },
+      "public": {
+        "bytes": 1089,
+        "sha256": "ff2fa8eb71c8de0c0cc73ce1ce8059c6d6b71dd0ae0b250b756c3b5c5b9e918d"
+      }
+    },
+    {
+      "file": "r5/study/run/native/WiFi/20261128/official/intake.json",
+      "reason": "host paths in recorded command and runtime metadata",
+      "source": {
+        "bytes": 5465,
+        "sha256": "299e057ca22d0d01d0ffe5f96e1f9ada627d26d26f3b8f2f1c3486ff2b101981"
+      },
+      "public": {
+        "bytes": 5113,
+        "sha256": "6ebcdfa17172da011e3577001cdf79c5af1f5368e9ec63a14a6fa8152f111d98"
+      }
+    },
+    {
+      "file": "r5/study/run/native/WiFi/20261128/official/process.json",
+      "reason": "host paths in recorded command and runtime metadata",
+      "source": {
+        "bytes": 582,
+        "sha256": "997574e9ec2fad03f65e27bb2fbeec7a03ce62aa8a765bca20bf7f06e1af0322"
+      },
+      "public": {
+        "bytes": 366,
+        "sha256": "b79a8d35e95a310055283f136fbe7ff33a726afa1c9b5ac10d2a6ca76860d68a"
+      }
+    },
+    {
+      "file": "r5/tools/lock_protocol.py",
+      "reason": "workspace name replaced in protocol prose template",
+      "source": {
+        "bytes": 8492,
+        "sha256": "fc764b97578e1a36cc1c52056042118184cbd00257a02c38e0a4b915536bcb55"
+      },
+      "public": {
+        "bytes": 8483,
+        "sha256": "3bc2eb597cb9c3e6893a92335d25601985dacfd6d5892b291bbc83a5a106ba70"
+      }
+    },
+    {
+      "file": "r5/tools/native_preflight.py",
+      "reason": "historical input paths made configurable",
+      "source": {
+        "bytes": 11769,
+        "sha256": "c4a535ddcbcf3ad051cd229957938d59009875649a012b30d807f41f15b7a9ff"
+      },
+      "public": {
+        "bytes": 11854,
+        "sha256": "b5077f18458322890b937dabe8e26998b3b71646a9f1b3f6aa7a90e88685c6d9"
+      }
+    },
+    {
+      "file": "verify.py",
+      "reason": "portable checks for original and public member identity",
+      "source": {
+        "bytes": 20300,
+        "sha256": "521f5daf0b64da3104b9cf4226e5df73fb1435405de7a47882bd59362d758be5"
+      },
+      "public": {
+        "bytes": 20489,
+        "sha256": "ad13c85e6b1cf52148ebeede64797f641f11a30646353328abc7e77f6eb05807"
+      }
+    }
+  ],
+  "public_filenames": "The guard study and two tools use descriptive public names mapped by verify_public_provenance.py."
+}

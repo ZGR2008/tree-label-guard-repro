@@ -1,0 +1,297 @@
+{
+  "status": "PASS",
+  "time_utc": "2026-11-23T07:12:22.695799+00:00",
+  "scope": "synthetic only; no dataset inputs or scores",
+  "protocol_sha256": "701b236da764563b796670ceebbf421aa1eddd24df9b225f38c11d83c860f36d",
+  "cases": {
+    "same_class": {
+      "domain": true,
+      "pure": true,
+      "gini_exact": "0",
+      "admissible_pure_splits": 3,
+      "all_children_gini_zero": true,
+      "native_support_from_test_binary": [
+        true,
+        true
+      ],
+      "factory_nodes": 1,
+      "guard_nodes": 1,
+      "check": "fit",
+      "tested_modes": [
+        "unconstrained"
+      ]
+    },
+    "other_classes_zero": {
+      "domain": true,
+      "pure": true,
+      "gini_exact": "0",
+      "admissible_pure_splits": 4,
+      "all_children_gini_zero": true,
+      "native_support_from_test_binary": [
+        true,
+        true
+      ],
+      "factory_nodes": 1,
+      "guard_nodes": 1,
+      "check": "fit",
+      "tested_modes": [
+        "unconstrained"
+      ]
+    },
+    "two_classes_positive": {
+      "domain": true,
+      "pure": false,
+      "gini_exact": "1/2",
+      "admissible_pure_splits": 0,
+      "all_children_gini_zero": null,
+      "native_support_from_test_binary": [
+        true,
+        false
+      ],
+      "factory_nodes": 7,
+      "guard_nodes": 7,
+      "check": "fit",
+      "tested_modes": [
+        "unconstrained"
+      ]
+    },
+    "subnormal_positive_other": {
+      "domain": true,
+      "pure": false,
+      "gini_exact": "404804506614621236704990693437834614099113299528284236713802716054860679135990693783920767402874248990374155728633623822779617474771586953734026799881477019843034848553132722728933815484186432682479535356945490137124014966849385397236206711298319112681620113024717539104666829230461005064372655017292012526615415482186989568/40966672143876732145176228848043091143928566425868314369800638377010779053124493714260960149070292229477000187962034707314131344279013990700557084216067703100110397626915930050017669416781158249744236172365003101763600273594402063864722325201532144604115521818460662623935143647469165084514879475815880467163982182410113805914447844779457075891031538468363908216810517822723492039020980870040719190286614684201295238177312719249441505882086527291313419595817508081875426388419631781370140552390478391047507272432486562878258678810809946602933048480817286793759460806153309039912356685554785323173025676755898821534735813264538129184002644822196225",
+      "admissible_pure_splits": 0,
+      "all_children_gini_zero": null,
+      "native_support_from_test_binary": [
+        true,
+        false
+      ],
+      "factory_nodes": 1,
+      "guard_nodes": 1,
+      "check": "fit",
+      "tested_modes": [
+        "unconstrained"
+      ]
+    },
+    "ordinary_rounding": {
+      "domain": true,
+      "pure": false,
+      "gini_exact": "2076918743413931166704348992372736/85166649222117510293704768381475881",
+      "admissible_pure_splits": 0,
+      "all_children_gini_zero": null,
+      "native_support_from_test_binary": [
+        true,
+        false
+      ],
+      "factory_nodes": 5,
+      "guard_nodes": 3,
+      "check": "fit",
+      "tested_modes": [
+        "unconstrained",
+        "max_depth",
+        "min_split",
+        "min_leaf",
+        "min_weight",
+        "entropy",
+        "random_splitter",
+        "sparse",
+        "multi_output",
+        "monotonic",
+        "best_first",
+        "regression"
+      ]
+    },
+    "one_positive_sample": {
+      "domain": true,
+      "pure": true,
+      "gini_exact": "0",
+      "admissible_pure_splits": 0,
+      "all_children_gini_zero": true,
+      "native_support_from_test_binary": [
+        true,
+        true
+      ],
+      "factory_nodes": 1,
+      "guard_nodes": 1,
+      "check": "fit",
+      "tested_modes": [
+        "unconstrained"
+      ]
+    },
+    "no_positive_sample": {
+      "domain": false,
+      "pure": false,
+      "gini_exact": null,
+      "admissible_pure_splits": 0,
+      "all_children_gini_zero": null,
+      "native_support_from_test_binary": [
+        false,
+        false
+      ],
+      "factory_nodes": 1,
+      "guard_nodes": 1,
+      "check": "fit",
+      "tested_modes": [
+        "unconstrained"
+      ]
+    },
+    "negative_weight": {
+      "domain": false,
+      "pure": false,
+      "gini_exact": null,
+      "admissible_pure_splits": 0,
+      "all_children_gini_zero": null,
+      "native_support_from_test_binary": [
+        false,
+        false
+      ],
+      "factory_nodes": 3,
+      "guard_nodes": 3,
+      "check": "fit",
+      "tested_modes": [
+        "unconstrained"
+      ]
+    },
+    "nan_weight": {
+      "domain": false,
+      "pure": false,
+      "gini_exact": null,
+      "admissible_pure_splits": 0,
+      "all_children_gini_zero": null,
+      "native_support_from_test_binary": [
+        false,
+        false
+      ],
+      "factory_nodes": null,
+      "guard_nodes": null,
+      "check": "ValueError",
+      "tested_modes": [
+        "unconstrained"
+      ]
+    },
+    "infinite_weight": {
+      "domain": false,
+      "pure": false,
+      "gini_exact": null,
+      "admissible_pure_splits": 0,
+      "all_children_gini_zero": null,
+      "native_support_from_test_binary": [
+        false,
+        false
+      ],
+      "factory_nodes": null,
+      "guard_nodes": null,
+      "check": "ValueError",
+      "tested_modes": [
+        "unconstrained"
+      ]
+    },
+    "negative_infinity": {
+      "domain": false,
+      "pure": false,
+      "gini_exact": null,
+      "admissible_pure_splits": 0,
+      "all_children_gini_zero": null,
+      "native_support_from_test_binary": [
+        false,
+        false
+      ],
+      "factory_nodes": null,
+      "guard_nodes": null,
+      "check": "ValueError",
+      "tested_modes": [
+        "unconstrained"
+      ]
+    },
+    "implicit_unit": {
+      "domain": true,
+      "pure": true,
+      "gini_exact": "0",
+      "admissible_pure_splits": 3,
+      "all_children_gini_zero": true,
+      "native_support_from_test_binary": [
+        true,
+        true
+      ],
+      "factory_nodes": 1,
+      "guard_nodes": 1,
+      "check": "fit",
+      "tested_modes": [
+        "unconstrained"
+      ]
+    }
+  },
+  "single_positive_class_test_total": 12,
+  "eight_required_categories_passed": true,
+  "original_other_stops_and_non_gini_paths_unchanged": true,
+  "exact_pure_binary_splits_zero": true,
+  "tiny_positive_min_subnormal_support_is_impure": true,
+  "ordinary_rounding": {
+    "weights": [
+      16,
+      0.1,
+      0.1
+    ],
+    "x": [
+      0,
+      1,
+      2
+    ],
+    "y": [
+      0,
+      1,
+      1
+    ],
+    "positive_child_indices": [
+      1,
+      2
+    ],
+    "child_gini_exact": "0",
+    "factory_child_gini_hex": "0x1.fe00000000000p-46",
+    "factory_child_gini": 2.8310687127941492e-14,
+    "factory_nodes": 5,
+    "guard_nodes": 3,
+    "predictions_unchanged": [
+      0,
+      1,
+      1
+    ]
+  },
+  "backends": {
+    "factory": {
+      "kind": "factory",
+      "module": "sklearn.tree._tree",
+      "path": "<REFERENCE_PYTHON>/Lib/site-packages/sklearn/tree/_tree.cp313-win_amd64.pyd",
+      "sha256": "74cb94cde562a9ec1f645725a9ebde36b1e0a51bf3c79f0b89c522cce11c8c64"
+    },
+    "control": {
+      "kind": "control",
+      "module": "sklearn.tree._tree",
+      "path": "<NATIVE_REFERENCE>/native_build/control/_tree.cp313-win_amd64.pyd",
+      "sha256": "4840ef0aa82d9187c9b500c951c8ca5b554723c72832cd2cf1430b6567f4e781"
+    },
+    "guard": {
+      "kind": "guard",
+      "module": "sklearn.tree._tree",
+      "path": "<NATIVE_REFERENCE>/native_build/guard/_tree.cp313-win_amd64.pyd",
+      "sha256": "1f77b8d6a06f920bd0111a6213ec3d85a1bf00dc56c767e5b2ebb37cb6b65051"
+    },
+    "audit": {
+      "kind": "audit",
+      "module": "sklearn.tree._tree",
+      "path": "<NATIVE_REFERENCE>/native_build/audit/_tree.cp313-win_amd64.pyd",
+      "sha256": "d535e918aa2e8fd7550c9eadbab8c266aa6070ca6baeb58b1ae68c7e40a4974d"
+    }
+  },
+  "artifacts": {
+    "audit.json": "c79fae45b41f23a21251d700e8132a7c5fd86a1da61fd1b924fcd045626e986b",
+    "audit.stderr.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "control.json": "5d988c12c243df67df1707f2033f5ec0aae708b48f1647fa4f01d52ebf7246bd",
+    "control.stderr.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "factory.json": "ca02e1a6385cb75d0695aa98223f19b395e7c4527149e68f0a8375c2b7682bf3",
+    "factory.stderr.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "guard.json": "9379f402ef3aed4fb3fe5fa0043ee39d29889484818660ab72ecce65d614e19a",
+    "guard.stderr.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "audit_variant_is_untimed": true,
+  "log_dir": "unit_logs/attempt_1"
+}

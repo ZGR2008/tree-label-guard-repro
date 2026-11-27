@@ -1,0 +1,355 @@
+{
+  "A": [
+    {
+      "path": "",
+      "event": 1,
+      "feature": "Ba",
+      "threshold_hex": "0x1.239078c000000p-1",
+      "majority_class": 2
+    },
+    {
+      "path": "L",
+      "event": 2,
+      "feature": "Al",
+      "threshold_hex": "-0x1.346e660000000p-3",
+      "majority_class": 2
+    },
+    {
+      "path": "LR",
+      "event": 32,
+      "feature": "K",
+      "threshold_hex": "-0x1.437de20000000p-1",
+      "majority_class": 2
+    },
+    {
+      "path": "LRR",
+      "event": 34,
+      "feature": "Mg",
+      "threshold_hex": "-0x1.50e24b8000000p-3",
+      "majority_class": 2
+    },
+    {
+      "path": "LRRR",
+      "event": 42,
+      "feature": "Ca",
+      "threshold_hex": "-0x1.a2f7690000000p-4",
+      "majority_class": 2
+    },
+    {
+      "path": "LRRRL",
+      "event": 43,
+      "feature": "Fe",
+      "threshold_hex": "0x1.a894af0000000p+0",
+      "majority_class": 2
+    },
+    {
+      "path": "LRRRLL",
+      "event": 44,
+      "feature": "RI",
+      "threshold_hex": "-0x1.65693f0000000p-2",
+      "majority_class": 2
+    },
+    {
+      "path": "LRRRLLR",
+      "event": 50,
+      "feature": "Si",
+      "threshold_hex": "-0x1.22b7800000000p-4",
+      "majority_class": 2
+    },
+    {
+      "path": "LRRRLLRR",
+      "event": 52,
+      "feature": "RI",
+      "threshold_hex": "-0x1.091a3b0000000p-2",
+      "majority_class": 1
+    },
+    {
+      "path": "LRRRLLRRR",
+      "event": 54,
+      "feature": "leaf",
+      "threshold_hex": "-0x1.0000000000000p+1",
+      "majority_class": 1
+    }
+  ],
+  "B": [
+    {
+      "path": "",
+      "event": 1,
+      "feature": "Ba",
+      "threshold_hex": "0x1.239078c000000p-1",
+      "majority_class": 2
+    },
+    {
+      "path": "L",
+      "event": 2,
+      "feature": "Al",
+      "threshold_hex": "-0x1.346e660000000p-3",
+      "majority_class": 2
+    },
+    {
+      "path": "LR",
+      "event": 30,
+      "feature": "K",
+      "threshold_hex": "-0x1.437de20000000p-1",
+      "majority_class": 2
+    },
+    {
+      "path": "LRR",
+      "event": 32,
+      "feature": "Mg",
+      "threshold_hex": "-0x1.50e24b8000000p-3",
+      "majority_class": 2
+    },
+    {
+      "path": "LRRR",
+      "event": 40,
+      "feature": "Ca",
+      "threshold_hex": "-0x1.a2f7690000000p-4",
+      "majority_class": 2
+    },
+    {
+      "path": "LRRRL",
+      "event": 41,
+      "feature": "Fe",
+      "threshold_hex": "0x1.a894af0000000p+0",
+      "majority_class": 2
+    },
+    {
+      "path": "LRRRLL",
+      "event": 42,
+      "feature": "RI",
+      "threshold_hex": "-0x1.65693f0000000p-2",
+      "majority_class": 2
+    },
+    {
+      "path": "LRRRLLR",
+      "event": 48,
+      "feature": "Si",
+      "threshold_hex": "-0x1.22b7800000000p-4",
+      "majority_class": 2
+    },
+    {
+      "path": "LRRRLLRR",
+      "event": 50,
+      "feature": "Ca",
+      "threshold_hex": "-0x1.3ca13a0000000p-2",
+      "majority_class": 1
+    },
+    {
+      "path": "LRRRLLRRL",
+      "event": 51,
+      "feature": "leaf",
+      "threshold_hex": "-0x1.0000000000000p+1",
+      "majority_class": 1
+    }
+  ],
+  "C": [
+    {
+      "path": "",
+      "event": 1,
+      "feature": "Ba",
+      "threshold_hex": "0x1.239078c000000p-1",
+      "majority_class": 2
+    },
+    {
+      "path": "L",
+      "event": 2,
+      "feature": "Al",
+      "threshold_hex": "-0x1.346e660000000p-3",
+      "majority_class": 2
+    },
+    {
+      "path": "LR",
+      "event": 30,
+      "feature": "K",
+      "threshold_hex": "-0x1.437de20000000p-1",
+      "majority_class": 2
+    },
+    {
+      "path": "LRR",
+      "event": 32,
+      "feature": "Mg",
+      "threshold_hex": "-0x1.50e24b8000000p-3",
+      "majority_class": 2
+    },
+    {
+      "path": "LRRR",
+      "event": 40,
+      "feature": "Ca",
+      "threshold_hex": "-0x1.a2f7690000000p-4",
+      "majority_class": 2
+    },
+    {
+      "path": "LRRRL",
+      "event": 41,
+      "feature": "Fe",
+      "threshold_hex": "0x1.a894af0000000p+0",
+      "majority_class": 2
+    },
+    {
+      "path": "LRRRLL",
+      "event": 42,
+      "feature": "RI",
+      "threshold_hex": "-0x1.65693f0000000p-2",
+      "majority_class": 2
+    },
+    {
+      "path": "LRRRLLR",
+      "event": 48,
+      "feature": "Si",
+      "threshold_hex": "-0x1.22b7800000000p-4",
+      "majority_class": 2
+    },
+    {
+      "path": "LRRRLLRR",
+      "event": 50,
+      "feature": "RI",
+      "threshold_hex": "-0x1.091a3b0000000p-2",
+      "majority_class": 1
+    },
+    {
+      "path": "LRRRLLRRR",
+      "event": 52,
+      "feature": "leaf",
+      "threshold_hex": "-0x1.0000000000000p+1",
+      "majority_class": 1
+    }
+  ],
+  "undo": [
+    {
+      "path": "",
+      "event": 1,
+      "feature": "Ba",
+      "threshold_hex": "0x1.239078c000000p-1",
+      "majority_class": 2
+    },
+    {
+      "path": "L",
+      "event": 2,
+      "feature": "Al",
+      "threshold_hex": "-0x1.346e660000000p-3",
+      "majority_class": 2
+    },
+    {
+      "path": "LR",
+      "event": 32,
+      "feature": "K",
+      "threshold_hex": "-0x1.437de20000000p-1",
+      "majority_class": 2
+    },
+    {
+      "path": "LRR",
+      "event": 34,
+      "feature": "Mg",
+      "threshold_hex": "-0x1.50e24b8000000p-3",
+      "majority_class": 2
+    },
+    {
+      "path": "LRRR",
+      "event": 42,
+      "feature": "Ca",
+      "threshold_hex": "-0x1.a2f7690000000p-4",
+      "majority_class": 2
+    },
+    {
+      "path": "LRRRL",
+      "event": 43,
+      "feature": "Fe",
+      "threshold_hex": "0x1.a894af0000000p+0",
+      "majority_class": 2
+    },
+    {
+      "path": "LRRRLL",
+      "event": 44,
+      "feature": "RI",
+      "threshold_hex": "-0x1.65693f0000000p-2",
+      "majority_class": 2
+    },
+    {
+      "path": "LRRRLLR",
+      "event": 50,
+      "feature": "Si",
+      "threshold_hex": "-0x1.22b7800000000p-4",
+      "majority_class": 2
+    },
+    {
+      "path": "LRRRLLRR",
+      "event": 52,
+      "feature": "RI",
+      "threshold_hex": "-0x1.091a3b0000000p-2",
+      "majority_class": 1
+    },
+    {
+      "path": "LRRRLLRRR",
+      "event": 54,
+      "feature": "leaf",
+      "threshold_hex": "-0x1.0000000000000p+1",
+      "majority_class": 1
+    }
+  ],
+  "integer": [
+    {
+      "path": "",
+      "event": 1,
+      "feature": "Ba",
+      "threshold_hex": "0x1.239078c000000p-1",
+      "majority_class": 2
+    },
+    {
+      "path": "L",
+      "event": 2,
+      "feature": "Al",
+      "threshold_hex": "-0x1.346e660000000p-3",
+      "majority_class": 2
+    },
+    {
+      "path": "LR",
+      "event": 30,
+      "feature": "K",
+      "threshold_hex": "-0x1.437de20000000p-1",
+      "majority_class": 2
+    },
+    {
+      "path": "LRR",
+      "event": 32,
+      "feature": "Mg",
+      "threshold_hex": "-0x1.50e24b8000000p-3",
+      "majority_class": 2
+    },
+    {
+      "path": "LRRR",
+      "event": 40,
+      "feature": "Ca",
+      "threshold_hex": "-0x1.a2f7690000000p-4",
+      "majority_class": 2
+    },
+    {
+      "path": "LRRRL",
+      "event": 41,
+      "feature": "Fe",
+      "threshold_hex": "0x1.a894af0000000p+0",
+      "majority_class": 2
+    },
+    {
+      "path": "LRRRLL",
+      "event": 42,
+      "feature": "RI",
+      "threshold_hex": "-0x1.65693f0000000p-2",
+      "majority_class": 2
+    },
+    {
+      "path": "LRRRLLR",
+      "event": 48,
+      "feature": "Na",
+      "threshold_hex": "-0x1.5eec788000000p-2",
+      "majority_class": 2
+    },
+    {
+      "path": "LRRRLLRR",
+      "event": 50,
+      "feature": "leaf",
+      "threshold_hex": "-0x1.0000000000000p+1",
+      "majority_class": 2
+    }
+  ]
+}

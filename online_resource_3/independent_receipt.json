@@ -1,0 +1,604 @@
+{
+  "status": "PASS",
+  "N": 106,
+  "native_A_nodes_and_members": 65,
+  "native_A_predictions_matched": 106,
+  "native_condensed_prediction_changes": 0,
+  "groups": [
+    9,
+    97
+  ],
+  "boundary_state_equal_A": {
+    "A": {
+      "rng": true,
+      "features": true,
+      "constant_slots": true,
+      "sample_ids": true,
+      "pending_bottom_to_top": true
+    },
+    "B": {
+      "rng": false,
+      "features": false,
+      "constant_slots": true,
+      "sample_ids": false,
+      "pending_bottom_to_top": true
+    },
+    "C": {
+      "rng": true,
+      "features": true,
+      "constant_slots": true,
+      "sample_ids": true,
+      "pending_bottom_to_top": true
+    },
+    "undo": {
+      "rng": true,
+      "features": true,
+      "constant_slots": true,
+      "sample_ids": true,
+      "pending_bottom_to_top": true
+    }
+  },
+  "shadow": {
+    "shadow_semantic_paths": [
+      "LLR",
+      "LLRL",
+      "LLRR"
+    ],
+    "shadow_events_all_fields_equal_A_subtree_except_number": true,
+    "full_later_splitter_state_matches_A": true,
+    "all_external_node_traces_match_A": 62,
+    "external_traces_after_boundary": 34
+  },
+  "results": {
+    "A": {
+      "correct": 75,
+      "vs_A": {
+        "changed": [],
+        "G": [],
+        "H": []
+      },
+      "vs_integer": {
+        "changed": [
+          2,
+          13,
+          27,
+          107,
+          119,
+          126,
+          128,
+          187,
+          190
+        ],
+        "G": [
+          2,
+          27,
+          119,
+          126
+        ],
+        "H": [
+          13,
+          128
+        ]
+      }
+    },
+    "B": {
+      "correct": 76,
+      "vs_A": {
+        "changed": [
+          13,
+          119,
+          128
+        ],
+        "G": [
+          13,
+          128
+        ],
+        "H": [
+          119
+        ]
+      },
+      "vs_integer": {
+        "changed": [
+          2,
+          27,
+          107,
+          126,
+          187,
+          190
+        ],
+        "G": [
+          2,
+          27,
+          126
+        ],
+        "H": []
+      },
+      "group_counts": {
+        "toward_integer": 3,
+        "kept_B1": 6,
+        "third_class": 0,
+        "new_change": 0,
+        "kept_agreement": 97
+      }
+    },
+    "C": {
+      "correct": 75,
+      "vs_A": {
+        "changed": [],
+        "G": [],
+        "H": []
+      },
+      "vs_integer": {
+        "changed": [
+          2,
+          13,
+          27,
+          107,
+          119,
+          126,
+          128,
+          187,
+          190
+        ],
+        "G": [
+          2,
+          27,
+          119,
+          126
+        ],
+        "H": [
+          13,
+          128
+        ]
+      },
+      "group_counts": {
+        "toward_integer": 0,
+        "kept_B1": 9,
+        "third_class": 0,
+        "new_change": 0,
+        "kept_agreement": 97
+      }
+    },
+    "undo": {
+      "correct": 75,
+      "vs_A": {
+        "changed": [],
+        "G": [],
+        "H": []
+      },
+      "vs_integer": {
+        "changed": [
+          2,
+          13,
+          27,
+          107,
+          119,
+          126,
+          128,
+          187,
+          190
+        ],
+        "G": [
+          2,
+          27,
+          119,
+          126
+        ],
+        "H": [
+          13,
+          128
+        ]
+      }
+    },
+    "integer": {
+      "correct": 73,
+      "vs_A": {
+        "changed": [
+          2,
+          13,
+          27,
+          107,
+          119,
+          126,
+          128,
+          187,
+          190
+        ],
+        "G": [
+          13,
+          128
+        ],
+        "H": [
+          2,
+          27,
+          119,
+          126
+        ]
+      },
+      "vs_integer": {
+        "changed": [],
+        "G": [],
+        "H": []
+      }
+    }
+  },
+  "changed_case_routes": {
+    "13": {
+      "truth": 1,
+      "A": 2,
+      "B": 1,
+      "integer": 1,
+      "A_first_changed_split": [
+        "LRRRLR",
+        55,
+        1,
+        -0.7027102708816528
+      ],
+      "B_first_changed_split": [
+        "LRRRLR",
+        53,
+        7,
+        -0.2903701215982437
+      ]
+    },
+    "119": {
+      "truth": 2,
+      "A": 2,
+      "B": 1,
+      "integer": 1,
+      "A_first_changed_split": [
+        "LRRRLR",
+        55,
+        1,
+        -0.7027102708816528
+      ],
+      "B_first_changed_split": [
+        "LRRRLR",
+        53,
+        7,
+        -0.2903701215982437
+      ]
+    },
+    "128": {
+      "truth": 2,
+      "A": 7,
+      "B": 2,
+      "integer": 2,
+      "A_first_changed_split": [
+        "LRRLR",
+        39,
+        6,
+        0.805500328540802
+      ],
+      "B_first_changed_split": [
+        "LRRLR",
+        37,
+        3,
+        0.7848231494426727
+      ]
+    }
+  },
+  "query2": {
+    "A": {
+      "prediction": 1,
+      "steps": [
+        {
+          "path": "",
+          "event": 1,
+          "feature": 7,
+          "threshold": "0x1.239078c000000p-1"
+        },
+        {
+          "path": "L",
+          "event": 2,
+          "feature": 3,
+          "threshold": "-0x1.346e660000000p-3"
+        },
+        {
+          "path": "LR",
+          "event": 32,
+          "feature": 5,
+          "threshold": "-0x1.437de20000000p-1"
+        },
+        {
+          "path": "LRR",
+          "event": 34,
+          "feature": 2,
+          "threshold": "-0x1.50e24b8000000p-3"
+        },
+        {
+          "path": "LRRR",
+          "event": 42,
+          "feature": 6,
+          "threshold": "-0x1.a2f7690000000p-4"
+        },
+        {
+          "path": "LRRRL",
+          "event": 43,
+          "feature": 8,
+          "threshold": "0x1.a894af0000000p+0"
+        },
+        {
+          "path": "LRRRLL",
+          "event": 44,
+          "feature": 0,
+          "threshold": "-0x1.65693f0000000p-2"
+        },
+        {
+          "path": "LRRRLLR",
+          "event": 50,
+          "feature": 4,
+          "threshold": "-0x1.22b7800000000p-4"
+        },
+        {
+          "path": "LRRRLLRR",
+          "event": 52,
+          "feature": 0,
+          "threshold": "-0x1.091a3b0000000p-2"
+        },
+        {
+          "path": "LRRRLLRRR",
+          "event": 54,
+          "feature": -2,
+          "threshold": "-0x1.0000000000000p+1"
+        }
+      ]
+    },
+    "B": {
+      "prediction": 1,
+      "steps": [
+        {
+          "path": "",
+          "event": 1,
+          "feature": 7,
+          "threshold": "0x1.239078c000000p-1"
+        },
+        {
+          "path": "L",
+          "event": 2,
+          "feature": 3,
+          "threshold": "-0x1.346e660000000p-3"
+        },
+        {
+          "path": "LR",
+          "event": 30,
+          "feature": 5,
+          "threshold": "-0x1.437de20000000p-1"
+        },
+        {
+          "path": "LRR",
+          "event": 32,
+          "feature": 2,
+          "threshold": "-0x1.50e24b8000000p-3"
+        },
+        {
+          "path": "LRRR",
+          "event": 40,
+          "feature": 6,
+          "threshold": "-0x1.a2f7690000000p-4"
+        },
+        {
+          "path": "LRRRL",
+          "event": 41,
+          "feature": 8,
+          "threshold": "0x1.a894af0000000p+0"
+        },
+        {
+          "path": "LRRRLL",
+          "event": 42,
+          "feature": 0,
+          "threshold": "-0x1.65693f0000000p-2"
+        },
+        {
+          "path": "LRRRLLR",
+          "event": 48,
+          "feature": 4,
+          "threshold": "-0x1.22b7800000000p-4"
+        },
+        {
+          "path": "LRRRLLRR",
+          "event": 50,
+          "feature": 6,
+          "threshold": "-0x1.3ca13a0000000p-2"
+        },
+        {
+          "path": "LRRRLLRRL",
+          "event": 51,
+          "feature": -2,
+          "threshold": "-0x1.0000000000000p+1"
+        }
+      ]
+    },
+    "C": {
+      "prediction": 1,
+      "steps": [
+        {
+          "path": "",
+          "event": 1,
+          "feature": 7,
+          "threshold": "0x1.239078c000000p-1"
+        },
+        {
+          "path": "L",
+          "event": 2,
+          "feature": 3,
+          "threshold": "-0x1.346e660000000p-3"
+        },
+        {
+          "path": "LR",
+          "event": 30,
+          "feature": 5,
+          "threshold": "-0x1.437de20000000p-1"
+        },
+        {
+          "path": "LRR",
+          "event": 32,
+          "feature": 2,
+          "threshold": "-0x1.50e24b8000000p-3"
+        },
+        {
+          "path": "LRRR",
+          "event": 40,
+          "feature": 6,
+          "threshold": "-0x1.a2f7690000000p-4"
+        },
+        {
+          "path": "LRRRL",
+          "event": 41,
+          "feature": 8,
+          "threshold": "0x1.a894af0000000p+0"
+        },
+        {
+          "path": "LRRRLL",
+          "event": 42,
+          "feature": 0,
+          "threshold": "-0x1.65693f0000000p-2"
+        },
+        {
+          "path": "LRRRLLR",
+          "event": 48,
+          "feature": 4,
+          "threshold": "-0x1.22b7800000000p-4"
+        },
+        {
+          "path": "LRRRLLRR",
+          "event": 50,
+          "feature": 0,
+          "threshold": "-0x1.091a3b0000000p-2"
+        },
+        {
+          "path": "LRRRLLRRR",
+          "event": 52,
+          "feature": -2,
+          "threshold": "-0x1.0000000000000p+1"
+        }
+      ]
+    },
+    "undo": {
+      "prediction": 1,
+      "steps": [
+        {
+          "path": "",
+          "event": 1,
+          "feature": 7,
+          "threshold": "0x1.239078c000000p-1"
+        },
+        {
+          "path": "L",
+          "event": 2,
+          "feature": 3,
+          "threshold": "-0x1.346e660000000p-3"
+        },
+        {
+          "path": "LR",
+          "event": 32,
+          "feature": 5,
+          "threshold": "-0x1.437de20000000p-1"
+        },
+        {
+          "path": "LRR",
+          "event": 34,
+          "feature": 2,
+          "threshold": "-0x1.50e24b8000000p-3"
+        },
+        {
+          "path": "LRRR",
+          "event": 42,
+          "feature": 6,
+          "threshold": "-0x1.a2f7690000000p-4"
+        },
+        {
+          "path": "LRRRL",
+          "event": 43,
+          "feature": 8,
+          "threshold": "0x1.a894af0000000p+0"
+        },
+        {
+          "path": "LRRRLL",
+          "event": 44,
+          "feature": 0,
+          "threshold": "-0x1.65693f0000000p-2"
+        },
+        {
+          "path": "LRRRLLR",
+          "event": 50,
+          "feature": 4,
+          "threshold": "-0x1.22b7800000000p-4"
+        },
+        {
+          "path": "LRRRLLRR",
+          "event": 52,
+          "feature": 0,
+          "threshold": "-0x1.091a3b0000000p-2"
+        },
+        {
+          "path": "LRRRLLRRR",
+          "event": 54,
+          "feature": -2,
+          "threshold": "-0x1.0000000000000p+1"
+        }
+      ]
+    },
+    "integer": {
+      "prediction": 2,
+      "steps": [
+        {
+          "path": "",
+          "event": 1,
+          "feature": 7,
+          "threshold": "0x1.239078c000000p-1"
+        },
+        {
+          "path": "L",
+          "event": 2,
+          "feature": 3,
+          "threshold": "-0x1.346e660000000p-3"
+        },
+        {
+          "path": "LR",
+          "event": 30,
+          "feature": 5,
+          "threshold": "-0x1.437de20000000p-1"
+        },
+        {
+          "path": "LRR",
+          "event": 32,
+          "feature": 2,
+          "threshold": "-0x1.50e24b8000000p-3"
+        },
+        {
+          "path": "LRRR",
+          "event": 40,
+          "feature": 6,
+          "threshold": "-0x1.a2f7690000000p-4"
+        },
+        {
+          "path": "LRRRL",
+          "event": 41,
+          "feature": 8,
+          "threshold": "0x1.a894af0000000p+0"
+        },
+        {
+          "path": "LRRRLL",
+          "event": 42,
+          "feature": 0,
+          "threshold": "-0x1.65693f0000000p-2"
+        },
+        {
+          "path": "LRRRLLR",
+          "event": 48,
+          "feature": 1,
+          "threshold": "-0x1.5eec788000000p-2"
+        },
+        {
+          "path": "LRRRLLRR",
+          "event": 50,
+          "feature": -2,
+          "threshold": "-0x1.0000000000000p+1"
+        }
+      ]
+    }
+  },
+  "no_fitting_by_verifier": true,
+  "scope": "Path traversal, membership, sealed outputs, state receipts and paired counts independently checked; no independent implementation of the training splitter or human reviewer."
+}

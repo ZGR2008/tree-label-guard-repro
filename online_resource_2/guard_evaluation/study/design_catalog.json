@@ -1,0 +1,41 @@
+[
+  {
+    "task": "Robot",
+    "display": "Robot",
+    "name": "Wall-Following Robot Navigation Data",
+    "id": 194,
+    "doi": "10.24432/C57C8W",
+    "N": 5456,
+    "d": 24,
+    "K": 4,
+    "selection": "Use only sensor_readings_24.data, columns 1–24. The final column is the movement label. Use Move-Forward=0, Sharp-Right-Turn=1, Slight-Left-Turn=2 and Slight-Right-Turn=3 after case normalization. Exclude the replicated 2- and 4-sensor views.",
+    "reference": "Freire A, Veloso M, Barreto G (2009) Wall-Following Robot Navigation Data [dataset]. UCI Machine Learning Repository.",
+    "citation": "Freire et al. 2009"
+  },
+  {
+    "task": "WiFi",
+    "display": "Wireless",
+    "name": "Wireless Indoor Localization",
+    "id": 422,
+    "doi": "10.24432/C51880",
+    "N": 2000,
+    "d": 7,
+    "K": 4,
+    "selection": "Use all rows in wifi_localization.txt. Columns 1–7 give numeric signal strengths, the last column gives the integer room code. Preserve the original integer coding.",
+    "reference": "Bhatt R (2017) Wireless Indoor Localization [dataset]. UCI Machine Learning Repository.",
+    "citation": "Bhatt 2017"
+  },
+  {
+    "task": "Accent",
+    "display": "Accent",
+    "name": "Speaker Accent Recognition",
+    "id": 518,
+    "doi": "10.24432/C52329",
+    "N": 329,
+    "d": 12,
+    "K": 6,
+    "selection": "Use only the numeric table accent-mfcc-data-1.csv and its X1–X12 predictors. Parse column names case-insensitively after stripping surrounding spaces and BOM. Encode language as ES=0, FR=1, GE=2, IT=3, UK=4, US=5. Exclude audio examples.",
+    "reference": "Speaker Accent Recognition (2020) [dataset]. UCI Machine Learning Repository.",
+    "citation": "Speaker Accent Recognition 2020"
+  }
+]

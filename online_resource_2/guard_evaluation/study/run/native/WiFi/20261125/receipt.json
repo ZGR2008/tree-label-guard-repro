@@ -1,0 +1,45 @@
+{
+  "task": "WiFi",
+  "seed": 20261125,
+  "input_sha256": "53f014d2f769fd8138fdb001d4b98df23f7bec5488298bef789980206446ad46",
+  "official_control_bitwise": true,
+  "query_count": 1000,
+  "train_count": 1000,
+  "backend_counts": {
+    "official": {
+      "nodes": 59,
+      "pure_opportunities": 25,
+      "searches": 29,
+      "interceptions": 0,
+      "residual_pure_searches": 3,
+      "accepted_splits": 29,
+      "mixed_interceptions": 0
+    },
+    "control": {
+      "nodes": 59,
+      "pure_opportunities": 25,
+      "searches": 29,
+      "interceptions": 0,
+      "residual_pure_searches": 3,
+      "accepted_splits": 29,
+      "mixed_interceptions": 0
+    },
+    "guard": {
+      "nodes": 53,
+      "pure_opportunities": 22,
+      "searches": 26,
+      "interceptions": 3,
+      "residual_pure_searches": 0,
+      "accepted_splits": 26,
+      "mixed_interceptions": 0
+    }
+  },
+  "node_storage": {
+    "aligned": true,
+    "identical": true,
+    "padding_only": false,
+    "different_bytes": 0
+  },
+  "timing_pairs": 54,
+  "query_labels_opened": false
+}

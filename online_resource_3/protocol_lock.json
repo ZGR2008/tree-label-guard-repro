@@ -1,0 +1,27 @@
+{
+  "frozen_at": "2026-11-23T13:43:23.331+08:00",
+  "protocol_sha256": "8a607515466b735d106c465cc73f95fcb80ca32e93352759f27572c32718a4ec",
+  "source_archive": "Glass source-replay inputs",
+  "inputs": {
+    "libcase.py": "925eaa109faef67b40c0906c8b9e4d41ed511aee9e3363d56a3b9b17bd243b1f",
+    "source_replay.py": "78f9614b8f32886a729fc5069ce3a5b7fca965049f4de32914afa6c546f2411c",
+    "case_input/train.csv": "df7af5963c459e2e9734039a1a981e6ba3715df598953c075c3474b341c22be1",
+    "case_input/query.csv": "21d71ba826a6ebd39247de9bf70fbdf2adaa25c0af679006261b1ecd3880506c",
+    "case_input/members.csv": "3eb832cfe5ba61c82764a5df54e8ab31b5898b7c3db540cf1d0a9f66177f680c",
+    "case_input/scaler.json": "657c46051a1d5e88dbc8f2c29f652072df2b03d328c30b7c5ef6d10f5e05c915",
+    "case_input/weights.csv": "7829dca595d2fc89300c21f9ce27a684cc28d4208e1222d22f4dfd6315051f89",
+    "case_input/predictions.csv": "6062c97ac922c05724b5c9512de171b77fb75cb7fb2d2e4cd3938ca2bd745522",
+    "case_input/branch_snapshot.npz": "0c4f31f851fa83dc2ed55ab402fcf464a746b3e677a7fa105122e9324297cea6",
+    "case_input/provenance.json": "6eafce0f2554ba449f8da5506ad29fb32ec4961cd688c6c74613f651d9077001",
+    "case_input/manifest.json": "729b260d9cb204fb20f3ce69e4ca216581afc26f675f89298ab2130bf93eb546",
+    "results/probe_native_tree.npz": "9ffe8c41f934dd7d36007335125f693a909bc57bb7e99f8264acfb7af7919062",
+    "sources/environment.json": "3456ae79328140639c7bf16114e1ec826db71b1df406c29bdaacd5de1edb41b7",
+    "sources/sklearn-LICENSE.txt": "1b74e02d0cb8e6502091124787fc91695b9dd92c9cb146d9d34830f9a300ab3c",
+    "sources/release/semicart-1.0.0.dist-info/licenses/LICENSE": "1e5bb2b9adc8c342474964e71ddfc5d259a953551eb4c18466357b5447325801",
+    "sources/tag_1.7.2/tree/_tree.pyx": "80a94fdac185c302979b7052f241e815700c3e155ccf22e9dea1415fd1b5ae73",
+    "sources/tag_1.7.2/tree/_splitter.pyx": "1a3d01fa1014f9304a8bdd0c47066ef7f597cbcbf4950a273688a76f54256ae1",
+    "sources/tag_1.7.2/tree/_criterion.pyx": "ba38df240527276cb6ae91e225ee71ba686e2c2e52d5e4aa4f2166a7210b376f",
+    "sources/tag_1.7.2/tree/_partitioner.pyx": "0afa6d0cdb6bf85ed6907b8e9343d537c51238073343e53d8db986fa80883a1b"
+  },
+  "evaluation_key_opened": false
+}

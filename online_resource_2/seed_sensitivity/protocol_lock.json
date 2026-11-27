@@ -1,0 +1,52 @@
+{
+  "status": "LOCKED_BEFORE_FITS",
+  "locked_at_beijing": "2026-11-27T10:50:37.211+08:00",
+  "protocol_file": "protocol.md",
+  "protocol_sha256": "8d59d6da171d444718fc99874bd9bedb7f070a3c309007ff071da2335a6eeb6e",
+  "classification": "post-hoc five-seed sensitivity on fixed previously used observations",
+  "tree_seeds": [
+    20261123,
+    17,
+    37,
+    73,
+    151
+  ],
+  "partitions": {
+    "Glass": [
+      20261127
+    ],
+    "Robot": [
+      20261124,
+      20261125,
+      20261126,
+      20261127,
+      20261128
+    ],
+    "WiFi": [
+      20261124,
+      20261125,
+      20261126,
+      20261127,
+      20261128
+    ],
+    "Accent": [
+      20261124,
+      20261125,
+      20261126,
+      20261127,
+      20261128
+    ]
+  },
+  "backends": [
+    "official",
+    "guard"
+  ],
+  "planned_partition_seed_pairs": 80,
+  "planned_native_fits": 160,
+  "frozen_inputs": {
+    "R5_Online_Resource_2_zip": "c112cfd8f51f3ab3b8e9532e9841adc7f317a8c0dcc99208da52586a30a6b890",
+    "R5_prospective_prediction_seal": "868d712691b7c8a24257fd3d44c11d2c8a1ddbdf22c87cc42b17698936aee1c1",
+    "historical_native_prediction_seal": "91ad590a9d9e70517dcde536270ecab62725e907b82a90f6fcb408bca6a0f357"
+  },
+  "query_labels_opened_for_this_analysis": false
+}

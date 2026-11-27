@@ -1,0 +1,3 @@
+# Source attribution for the archived replay kernel
+The classifier is the dense depth-first implementation in scikit-learn 1.7.2. The matching sources are under sources/tag_1.7.2/tree/ relative to this note. The licence notice is sources/sklearn-LICENSE.txt. The versioned public source is https://github.com/scikit-learn/scikit-learn/tree/1.7.2/sklearn/tree .
+The source replay uses sklearn.tree._partitioner._py_sort and sklearn.utils._random._our_rand_r_py. The hash check in run_case.py verifies the expected native files. The label-purity guard used in the separate seven-task experiment is in Online Resource 2. It is not the single-event intervention in this case.

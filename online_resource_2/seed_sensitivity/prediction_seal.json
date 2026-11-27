@@ -1,0 +1,20 @@
+{
+  "status": "SEALED",
+  "sealed_at_beijing": "2026-11-27T10:53:30.861+08:00",
+  "protocol_lock_sha256": "07608dce8416ac00dd1b6d4402aa1bbeaefdb9eafd70beb98667e2ab10b64ec2",
+  "execution_lock_sha256": "c011f968be19ee71acb2caa8fef7a08bcebdd1f105637cd18eb817e9dc7d3840",
+  "preexisting_scored_archive_sha256": "c112cfd8f51f3ab3b8e9532e9841adc7f317a8c0dcc99208da52586a30a6b890",
+  "native_fits": 160,
+  "partition_seed_pairs": 80,
+  "query_prediction_rows": 97855,
+  "node_ledger_rows": 10042,
+  "query_labels_opened_for_this_analysis": false,
+  "files": {
+    "baseline_alignment.json": "c04ea34251ceea5007f60fa4f3c47f56975da5cf27d84d80f4eb116ea6943121",
+    "unscored_predictions.csv.gz": "49d131f504ed7aa2f9a03ece65779280566aa38577c71018b5c04a7543531592",
+    "node_ledger.csv.gz": "bc14fa9f0f59d84366057e31a66cb37677b572d26b505c5a566d52cfa2877a73",
+    "training_labels_weights.csv.gz": "75321887a2fb8435e78cc355c41eaf5ca6b1f8c19807bf3479f97d4c14eee1c3",
+    "protocol.md": "8d59d6da171d444718fc99874bd9bedb7f070a3c309007ff071da2335a6eeb6e",
+    "protocol_lock.json": "07608dce8416ac00dd1b6d4402aa1bbeaefdb9eafd70beb98667e2ab10b64ec2"
+  }
+}

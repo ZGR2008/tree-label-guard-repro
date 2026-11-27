@@ -1,0 +1,45 @@
+{
+  "task": "Accent",
+  "seed": 20261126,
+  "input_sha256": "194b66e3ad01b382a7ae94f7eb598be2e72042fb07e37ae1c4a93c96257bed56",
+  "official_control_bitwise": true,
+  "query_count": 165,
+  "train_count": 164,
+  "backend_counts": {
+    "official": {
+      "nodes": 81,
+      "pure_opportunities": 22,
+      "searches": 40,
+      "interceptions": 0,
+      "residual_pure_searches": 2,
+      "accepted_splits": 40,
+      "mixed_interceptions": 0
+    },
+    "control": {
+      "nodes": 81,
+      "pure_opportunities": 22,
+      "searches": 40,
+      "interceptions": 0,
+      "residual_pure_searches": 2,
+      "accepted_splits": 40,
+      "mixed_interceptions": 0
+    },
+    "guard": {
+      "nodes": 77,
+      "pure_opportunities": 20,
+      "searches": 38,
+      "interceptions": 4,
+      "residual_pure_searches": 0,
+      "accepted_splits": 38,
+      "mixed_interceptions": 0
+    }
+  },
+  "node_storage": {
+    "aligned": true,
+    "identical": true,
+    "padding_only": false,
+    "different_bytes": 0
+  },
+  "timing_pairs": 54,
+  "query_labels_opened": false
+}

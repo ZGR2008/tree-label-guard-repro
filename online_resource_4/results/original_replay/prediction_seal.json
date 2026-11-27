@@ -1,0 +1,20 @@
+{
+  "sealed_at": "2026-11-27T09:55:29.692+08:00",
+  "before_opening_query_labels": true,
+  "artifacts": {
+    "tree_A.json": "f3bab6ed3ceb28bdd90c148bdcb6b22d4169dc1dd5c676477925e235bde30c4d",
+    "tree_B.json": "dbbdbadbefb72a332691710ee0ed97ac0763719908071cd1cc948b5792d3ae30",
+    "tree_C.json": "b017f0c99104c4ec76cd7069f591781e908adb6873bb0a4721f02134e7224445",
+    "tree_undo.json": "d1807d584ed3d29bd4980a2a7587d7dfd9ca7c59fa61e8fa8f0ea7082c1dd4cf",
+    "predictions_A_unscored.csv": "45e65528a46375a9b6dd66a8081aa1cfa54ba2537102d8f45672438402a3e134",
+    "predictions_sealed.csv": "5b278de13f9f40ef41bef1066e39da4668b1b557e81112d991a4f33bfa6b3281",
+    "all_query_paths.csv": "386e7a5aefd5f1bd8670a0c34e7099304ad355e4abc4041cffd37cb332bd5acf",
+    "query2_routes.json": "02a8c2b250dcf67d4a1bb926bf940ff22ac64e92f313c1bb6a16892241a0b1d7",
+    "structure_by_path.csv": "88c664438b6e4d149a608664ae587152d52b28b60e8ed07669e54a2ab3ccf0f6",
+    "states.json": "117c37d50d43e5b05fdebd9690adf9f420983bfc409762d3e1972da24038de54",
+    "training_receipt.json": "38f6fe2f7257b9fcda48ac6fb337b214ead6d477b5a5b563473feb1a3c0e79e9",
+    "baseline_receipt.json": "45ee308a0b84883679bb781ab56caf130360705df3f000532ef603f4272fe0b8",
+    "A_by_path.json": "cecae2b3c1a52919da60d68035488ad2877d4ab024e8ce26088fe3da93e2acea",
+    "execution_lock.json": "c34b1d8873a31d73c4daa27d7cb8074333273f8a88d224184d8d57113cabaeb0"
+  }
+}

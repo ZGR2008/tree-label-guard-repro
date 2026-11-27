@@ -1,0 +1,193 @@
+{
+  "status": "PASS",
+  "sealed_at_beijing": "2026-11-27T01:09:39.194+08:00",
+  "protocol_sha256": "f531642e28583e6ff0296ff15d2c7d8fd2be7c5900cd2549f1a5d8cbed2565de",
+  "metadata_sha256": "17c0ae0f09d15f59265c930d07a6ec68530be3e8ff4e55ddcce49cbe04e001ef",
+  "download_receipt_sha256": "9a1bf008f2b2af80bcc189258d6cf109a64976b243987517864d0403e56ff52b",
+  "scikit_learn_version": "1.7.2",
+  "numpy_version": "2.5.4",
+  "rules": "Zero-based source row order, big-endian binary64 with canonical signed zero, SHA-256 group keys, unstratified GroupShuffleSplit(0.5) by group with five preset seeds.",
+  "split_count": 15,
+  "target_values_decoded": 0,
+  "tasks": {
+    "Robot": {
+      "N": 5456,
+      "d": 24,
+      "distinct_groups": 5456,
+      "splits": {
+        "20261124": {
+          "train_rows": 2728,
+          "query_rows": 2728,
+          "train_groups": 2728,
+          "query_groups": 2728,
+          "group_overlap": 0,
+          "path": "study/splits/Robot/20261124.npz",
+          "sha256": "956a5cfc6af4ae3601219dbddcc6911b0d1bdc9005f821230d6ac2d94ff2ee61"
+        },
+        "20261125": {
+          "train_rows": 2728,
+          "query_rows": 2728,
+          "train_groups": 2728,
+          "query_groups": 2728,
+          "group_overlap": 0,
+          "path": "study/splits/Robot/20261125.npz",
+          "sha256": "b8d5ddf0644175df4f2bd42451995deda19fd2bcbdfa186038d1f1231efdcd28"
+        },
+        "20261126": {
+          "train_rows": 2728,
+          "query_rows": 2728,
+          "train_groups": 2728,
+          "query_groups": 2728,
+          "group_overlap": 0,
+          "path": "study/splits/Robot/20261126.npz",
+          "sha256": "2607691d526da96a5ca0edc13dab2a8035cf25627b3f14aebfc2401a58e8447d"
+        },
+        "20261127": {
+          "train_rows": 2728,
+          "query_rows": 2728,
+          "train_groups": 2728,
+          "query_groups": 2728,
+          "group_overlap": 0,
+          "path": "study/splits/Robot/20261127.npz",
+          "sha256": "2a4c537fe1209c7a421653e3fcec504fd28cc8f030b6255ebb1cc09bba434615"
+        },
+        "20261128": {
+          "train_rows": 2728,
+          "query_rows": 2728,
+          "train_groups": 2728,
+          "query_groups": 2728,
+          "group_overlap": 0,
+          "path": "study/splits/Robot/20261128.npz",
+          "sha256": "46310df13d11e4acfae0cb1337aa94bdfc30c910ddfa39b012c5073f68dbf183"
+        }
+      }
+    },
+    "WiFi": {
+      "N": 2000,
+      "d": 7,
+      "distinct_groups": 2000,
+      "splits": {
+        "20261124": {
+          "train_rows": 1000,
+          "query_rows": 1000,
+          "train_groups": 1000,
+          "query_groups": 1000,
+          "group_overlap": 0,
+          "path": "study/splits/WiFi/20261124.npz",
+          "sha256": "77d19ff9ce2391f81a3c9079836a4c723e2f25dab549334f5ff90edff631c1c7"
+        },
+        "20261125": {
+          "train_rows": 1000,
+          "query_rows": 1000,
+          "train_groups": 1000,
+          "query_groups": 1000,
+          "group_overlap": 0,
+          "path": "study/splits/WiFi/20261125.npz",
+          "sha256": "e616b29dc445be9230608bfdcc9ce91c19f5529cfa9e715bd9ca882415769956"
+        },
+        "20261126": {
+          "train_rows": 1000,
+          "query_rows": 1000,
+          "train_groups": 1000,
+          "query_groups": 1000,
+          "group_overlap": 0,
+          "path": "study/splits/WiFi/20261126.npz",
+          "sha256": "b8f6fef1ab40ba41aed1358fd1410f68a5ac606e8e1cdacec3ef6fdd5e6ef192"
+        },
+        "20261127": {
+          "train_rows": 1000,
+          "query_rows": 1000,
+          "train_groups": 1000,
+          "query_groups": 1000,
+          "group_overlap": 0,
+          "path": "study/splits/WiFi/20261127.npz",
+          "sha256": "5e924121167a4884a67c35d2ef67a38796c02abc499fd55d891633dda760787b"
+        },
+        "20261128": {
+          "train_rows": 1000,
+          "query_rows": 1000,
+          "train_groups": 1000,
+          "query_groups": 1000,
+          "group_overlap": 0,
+          "path": "study/splits/WiFi/20261128.npz",
+          "sha256": "ade380195f4e40d1912fd3d7d4df0c5a0b32d707643c1fc8f98fb94dfd2667ed"
+        }
+      }
+    },
+    "Accent": {
+      "N": 329,
+      "d": 12,
+      "distinct_groups": 329,
+      "splits": {
+        "20261124": {
+          "train_rows": 164,
+          "query_rows": 165,
+          "train_groups": 164,
+          "query_groups": 165,
+          "group_overlap": 0,
+          "path": "study/splits/Accent/20261124.npz",
+          "sha256": "308157b580fb62d984506704f1fc74b0396baf2d3672a540c80be483f37f2b58"
+        },
+        "20261125": {
+          "train_rows": 164,
+          "query_rows": 165,
+          "train_groups": 164,
+          "query_groups": 165,
+          "group_overlap": 0,
+          "path": "study/splits/Accent/20261125.npz",
+          "sha256": "487ea2535928152268699e174658fa64ba5b833b099746761a5dc4b383cb854a"
+        },
+        "20261126": {
+          "train_rows": 164,
+          "query_rows": 165,
+          "train_groups": 164,
+          "query_groups": 165,
+          "group_overlap": 0,
+          "path": "study/splits/Accent/20261126.npz",
+          "sha256": "91957689ecf75ee7408f5673681220c210454616d2ef0660eae0c1e146296973"
+        },
+        "20261127": {
+          "train_rows": 164,
+          "query_rows": 165,
+          "train_groups": 164,
+          "query_groups": 165,
+          "group_overlap": 0,
+          "path": "study/splits/Accent/20261127.npz",
+          "sha256": "c5260e0427ba413d58f3037e661c2f00993353d83cd0d043436deba16e18bf0d"
+        },
+        "20261128": {
+          "train_rows": 164,
+          "query_rows": 165,
+          "train_groups": 164,
+          "query_groups": 165,
+          "group_overlap": 0,
+          "path": "study/splits/Accent/20261128.npz",
+          "sha256": "ccf910157b3b4c4cf0078bd9298b2d4ebf5b97eca98d884d7cd57fb293011159"
+        }
+      }
+    }
+  },
+  "files": {
+    "study/features/Robot.npz": "8329bb44f38bdfe856e09668f01cab483b26ecc3f1cb27fdc83d2f455f7a7ff7",
+    "study/groups/Robot.npz": "72069f09d9ef03da5c3367fb9c3751afbdad65f8575506934385ded8434eee6f",
+    "study/splits/Robot/20261124.npz": "956a5cfc6af4ae3601219dbddcc6911b0d1bdc9005f821230d6ac2d94ff2ee61",
+    "study/splits/Robot/20261125.npz": "b8d5ddf0644175df4f2bd42451995deda19fd2bcbdfa186038d1f1231efdcd28",
+    "study/splits/Robot/20261126.npz": "2607691d526da96a5ca0edc13dab2a8035cf25627b3f14aebfc2401a58e8447d",
+    "study/splits/Robot/20261127.npz": "2a4c537fe1209c7a421653e3fcec504fd28cc8f030b6255ebb1cc09bba434615",
+    "study/splits/Robot/20261128.npz": "46310df13d11e4acfae0cb1337aa94bdfc30c910ddfa39b012c5073f68dbf183",
+    "study/features/WiFi.npz": "b3b6230bce1b84e013c6ff687de9307fb36bd6194bec40b6a968938baec5344b",
+    "study/groups/WiFi.npz": "3537c1235311d0c4d38ac6968f4fc5eef4cdf923836ca7ce3c97eee7f4bf63fc",
+    "study/splits/WiFi/20261124.npz": "77d19ff9ce2391f81a3c9079836a4c723e2f25dab549334f5ff90edff631c1c7",
+    "study/splits/WiFi/20261125.npz": "e616b29dc445be9230608bfdcc9ce91c19f5529cfa9e715bd9ca882415769956",
+    "study/splits/WiFi/20261126.npz": "b8f6fef1ab40ba41aed1358fd1410f68a5ac606e8e1cdacec3ef6fdd5e6ef192",
+    "study/splits/WiFi/20261127.npz": "5e924121167a4884a67c35d2ef67a38796c02abc499fd55d891633dda760787b",
+    "study/splits/WiFi/20261128.npz": "ade380195f4e40d1912fd3d7d4df0c5a0b32d707643c1fc8f98fb94dfd2667ed",
+    "study/features/Accent.npz": "cb7efb6996ea5234abc896108cd0eedd86b65f1835f276c188552ccdfef9fd5a",
+    "study/groups/Accent.npz": "b4a823c0cde54cc06985e148bf6e0bc033cbda1c40e2935caf72fecfd2ac0558",
+    "study/splits/Accent/20261124.npz": "308157b580fb62d984506704f1fc74b0396baf2d3672a540c80be483f37f2b58",
+    "study/splits/Accent/20261125.npz": "487ea2535928152268699e174658fa64ba5b833b099746761a5dc4b383cb854a",
+    "study/splits/Accent/20261126.npz": "91957689ecf75ee7408f5673681220c210454616d2ef0660eae0c1e146296973",
+    "study/splits/Accent/20261127.npz": "c5260e0427ba413d58f3037e661c2f00993353d83cd0d043436deba16e18bf0d",
+    "study/splits/Accent/20261128.npz": "ccf910157b3b4c4cf0078bd9298b2d4ebf5b97eca98d884d7cd57fb293011159"
+  }
+}

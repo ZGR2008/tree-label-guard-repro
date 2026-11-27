@@ -1,0 +1,150 @@
+{
+  "status": "PASS",
+  "sealed_at_beijing": "2026-11-27T01:09:48.755+08:00",
+  "protocol_sha256": "f531642e28583e6ff0296ff15d2c7d8fd2be7c5900cd2549f1a5d8cbed2565de",
+  "group_seal_sha256": "f80343cba2b86f15385a3383ffc32c9b2b0bf2fa75672d58dd11912d95beb372",
+  "label_source_seal_sha256": "76c37bfc2ecf683844a3246b3b5bf7d557c33c88b0a242b6b26f6e2aef4bb5f3",
+  "split_count": 15,
+  "decoded_training_label_appearances": 19460,
+  "query_label_appearances_decoded": 0,
+  "label_access_scope": "split-specific training labels only",
+  "splits": [
+    {
+      "task": "Robot",
+      "seed": 20261124,
+      "path": "study/inputs/Robot/20261124.npz",
+      "sha256": "06ae901de3f47311a08643ffd9cebb901300b8256755e27c54eb34094a462989",
+      "train_rows": 2728,
+      "query_rows": 2728
+    },
+    {
+      "task": "Robot",
+      "seed": 20261125,
+      "path": "study/inputs/Robot/20261125.npz",
+      "sha256": "bff42fd66f103a66a4891ca3150cb9ccfa9c905a18510162f70231f1e5fdad66",
+      "train_rows": 2728,
+      "query_rows": 2728
+    },
+    {
+      "task": "Robot",
+      "seed": 20261126,
+      "path": "study/inputs/Robot/20261126.npz",
+      "sha256": "a6ee93a890b44443bde24d8aa66062d757d50147256845b87e6f8ddaada3600e",
+      "train_rows": 2728,
+      "query_rows": 2728
+    },
+    {
+      "task": "Robot",
+      "seed": 20261127,
+      "path": "study/inputs/Robot/20261127.npz",
+      "sha256": "7af901bc44e520004f3eaa39d61bd6d06f6771773a2490e37794929199540f39",
+      "train_rows": 2728,
+      "query_rows": 2728
+    },
+    {
+      "task": "Robot",
+      "seed": 20261128,
+      "path": "study/inputs/Robot/20261128.npz",
+      "sha256": "cdf220cb62505d1be12b76064222bd2e6bc0425c33c875ed71fe4a744999b603",
+      "train_rows": 2728,
+      "query_rows": 2728
+    },
+    {
+      "task": "WiFi",
+      "seed": 20261124,
+      "path": "study/inputs/WiFi/20261124.npz",
+      "sha256": "06afe06a6388982fae85ddf692ce5c28b222f66f48116468fbd819fcbdd0f277",
+      "train_rows": 1000,
+      "query_rows": 1000
+    },
+    {
+      "task": "WiFi",
+      "seed": 20261125,
+      "path": "study/inputs/WiFi/20261125.npz",
+      "sha256": "53f014d2f769fd8138fdb001d4b98df23f7bec5488298bef789980206446ad46",
+      "train_rows": 1000,
+      "query_rows": 1000
+    },
+    {
+      "task": "WiFi",
+      "seed": 20261126,
+      "path": "study/inputs/WiFi/20261126.npz",
+      "sha256": "64a2a823b3cb521d2e75b2e9f03358eacc4308ace3b56f0738686e2d753e348a",
+      "train_rows": 1000,
+      "query_rows": 1000
+    },
+    {
+      "task": "WiFi",
+      "seed": 20261127,
+      "path": "study/inputs/WiFi/20261127.npz",
+      "sha256": "8ca3b08aca8c206ffc9707a32c1c0d3022528fde6e4ec2972d0262a4ba5891c9",
+      "train_rows": 1000,
+      "query_rows": 1000
+    },
+    {
+      "task": "WiFi",
+      "seed": 20261128,
+      "path": "study/inputs/WiFi/20261128.npz",
+      "sha256": "505f7e695d20f8a49ad8893391465c853c2a5b0593caff488d897032d0c2c487",
+      "train_rows": 1000,
+      "query_rows": 1000
+    },
+    {
+      "task": "Accent",
+      "seed": 20261124,
+      "path": "study/inputs/Accent/20261124.npz",
+      "sha256": "6f61efb3d0d3d8b1e3bbc110325e7e7b500e74ae67047fb77791f4d81b715451",
+      "train_rows": 164,
+      "query_rows": 165
+    },
+    {
+      "task": "Accent",
+      "seed": 20261125,
+      "path": "study/inputs/Accent/20261125.npz",
+      "sha256": "31423cd67d5dd07696e0d98a74813f8dc91c91eb62226691a307d1343b6e38b2",
+      "train_rows": 164,
+      "query_rows": 165
+    },
+    {
+      "task": "Accent",
+      "seed": 20261126,
+      "path": "study/inputs/Accent/20261126.npz",
+      "sha256": "194b66e3ad01b382a7ae94f7eb598be2e72042fb07e37ae1c4a93c96257bed56",
+      "train_rows": 164,
+      "query_rows": 165
+    },
+    {
+      "task": "Accent",
+      "seed": 20261127,
+      "path": "study/inputs/Accent/20261127.npz",
+      "sha256": "d2dfec3809d68d42654f903e52773953a04b424b59b90f7f31c58d204825157e",
+      "train_rows": 164,
+      "query_rows": 165
+    },
+    {
+      "task": "Accent",
+      "seed": 20261128,
+      "path": "study/inputs/Accent/20261128.npz",
+      "sha256": "01a44085045fc785e2f98bf84df624cf6ce96f2e8051647482bbc94431ea2747",
+      "train_rows": 164,
+      "query_rows": 165
+    }
+  ],
+  "files": {
+    "study/inputs/Robot/20261124.npz": "06ae901de3f47311a08643ffd9cebb901300b8256755e27c54eb34094a462989",
+    "study/inputs/Robot/20261125.npz": "bff42fd66f103a66a4891ca3150cb9ccfa9c905a18510162f70231f1e5fdad66",
+    "study/inputs/Robot/20261126.npz": "a6ee93a890b44443bde24d8aa66062d757d50147256845b87e6f8ddaada3600e",
+    "study/inputs/Robot/20261127.npz": "7af901bc44e520004f3eaa39d61bd6d06f6771773a2490e37794929199540f39",
+    "study/inputs/Robot/20261128.npz": "cdf220cb62505d1be12b76064222bd2e6bc0425c33c875ed71fe4a744999b603",
+    "study/inputs/WiFi/20261124.npz": "06afe06a6388982fae85ddf692ce5c28b222f66f48116468fbd819fcbdd0f277",
+    "study/inputs/WiFi/20261125.npz": "53f014d2f769fd8138fdb001d4b98df23f7bec5488298bef789980206446ad46",
+    "study/inputs/WiFi/20261126.npz": "64a2a823b3cb521d2e75b2e9f03358eacc4308ace3b56f0738686e2d753e348a",
+    "study/inputs/WiFi/20261127.npz": "8ca3b08aca8c206ffc9707a32c1c0d3022528fde6e4ec2972d0262a4ba5891c9",
+    "study/inputs/WiFi/20261128.npz": "505f7e695d20f8a49ad8893391465c853c2a5b0593caff488d897032d0c2c487",
+    "study/inputs/Accent/20261124.npz": "6f61efb3d0d3d8b1e3bbc110325e7e7b500e74ae67047fb77791f4d81b715451",
+    "study/inputs/Accent/20261125.npz": "31423cd67d5dd07696e0d98a74813f8dc91c91eb62226691a307d1343b6e38b2",
+    "study/inputs/Accent/20261126.npz": "194b66e3ad01b382a7ae94f7eb598be2e72042fb07e37ae1c4a93c96257bed56",
+    "study/inputs/Accent/20261127.npz": "d2dfec3809d68d42654f903e52773953a04b424b59b90f7f31c58d204825157e",
+    "study/inputs/Accent/20261128.npz": "01a44085045fc785e2f98bf84df624cf6ce96f2e8051647482bbc94431ea2747"
+  }
+}

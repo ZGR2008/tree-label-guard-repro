@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "Please cite the versioned Zenodo software record for the release you used."
+type: software
+title: "Reproducibility materials for Equivalent Weight Formulas, Different Decision Trees: How a Label Check Prevents Roundoff-Triggered Searches"
+authors:
+  - family-names: Zeng
+    given-names: Guorui
+  - family-names: Li
+    given-names: Zhengju
+  - family-names: Luo
+    given-names: Jing
+  - family-names: Luo
+    given-names: Fuxia
+abstract: "Offline verification of paired predictions, native stopping decisions, local impurity arithmetic and component restoration for a weighted decision tree. The saved five-seed predictions support within-seed and cross-seed disagreement comparisons."
+keywords:
+  - decision trees
+  - numerical reproducibility
+  - floating-point arithmetic
+  - semi-supervised learning
+license: MIT
+version: "1.0.0"
+repository-code: "https://github.com/ZGR2008/tree-label-guard-repro"

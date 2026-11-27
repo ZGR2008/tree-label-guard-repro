@@ -1,0 +1,45 @@
+{
+  "task": "Robot",
+  "seed": 20261124,
+  "input_sha256": "06ae901de3f47311a08643ffd9cebb901300b8256755e27c54eb34094a462989",
+  "official_control_bitwise": true,
+  "query_count": 2728,
+  "train_count": 2728,
+  "backend_counts": {
+    "official": {
+      "nodes": 49,
+      "pure_opportunities": 18,
+      "searches": 24,
+      "interceptions": 0,
+      "residual_pure_searches": 1,
+      "accepted_splits": 24,
+      "mixed_interceptions": 0
+    },
+    "control": {
+      "nodes": 49,
+      "pure_opportunities": 18,
+      "searches": 24,
+      "interceptions": 0,
+      "residual_pure_searches": 1,
+      "accepted_splits": 24,
+      "mixed_interceptions": 0
+    },
+    "guard": {
+      "nodes": 47,
+      "pure_opportunities": 18,
+      "searches": 23,
+      "interceptions": 2,
+      "residual_pure_searches": 0,
+      "accepted_splits": 23,
+      "mixed_interceptions": 0
+    }
+  },
+  "node_storage": {
+    "aligned": true,
+    "identical": true,
+    "padding_only": false,
+    "different_bytes": 0
+  },
+  "timing_pairs": 54,
+  "query_labels_opened": false
+}

@@ -1,0 +1,39 @@
+{
+  "M": 106,
+  "N": 108,
+  "cpu_threads": 1,
+  "exact_distance_tie_queries": 0,
+  "files_opened_for_inputs": [
+    "[historical workstation path omitted]",
+    "[historical workstation path omitted]",
+    "[historical workstation path omitted]",
+    "[historical workstation path omitted]",
+    "[historical workstation path omitted]"
+  ],
+  "max_abs_B1_minus_scaled_div_M": 4.440892098500626e-16,
+  "semicart": "1.0.0",
+  "time": "2026-11-23T12:51:34.091+08:00",
+  "tree_parameters": {
+    "ccp_alpha": 0.0,
+    "class_weight": null,
+    "criterion": "gini",
+    "max_depth": null,
+    "max_features": null,
+    "max_leaf_nodes": null,
+    "min_impurity_decrease": 0.0,
+    "min_samples_leaf": 1,
+    "min_samples_split": 2,
+    "min_weight_fraction_leaf": 0.0,
+    "monotonic_cst": null,
+    "random_state": 20261123,
+    "splitter": "best"
+  },
+  "versions": {
+    "joblib": "1.6.0",
+    "numpy": "2.5.4",
+    "python": "3.13.2",
+    "scikit-learn": "1.7.2",
+    "scipy": "1.18.1",
+    "threadpoolctl": "3.8.0"
+  }
+}

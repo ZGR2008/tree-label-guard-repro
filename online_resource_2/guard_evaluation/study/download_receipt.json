@@ -1,0 +1,93 @@
+{
+  "status": "PASS",
+  "protocol_sha256": "f531642e28583e6ff0296ff15d2c7d8fd2be7c5900cd2549f1a5d8cbed2565de",
+  "protocol_lock_sha256": "94ce2888f7e495af040778e3a70caddd65865a1e295350988725ac9dd8885e35",
+  "design_catalog_sha256": "285051a4ce58f19b8f3e301e14dd7378619a867b65ae459b24438e267d7520e0",
+  "records": [
+    {
+      "task": "Robot",
+      "uci_id": 194,
+      "requested_url": "https://archive.ics.uci.edu/static/public/194/wall+following+robot+navigation+data.zip",
+      "requested_at_beijing": "2026-11-27T01:06:59.383+08:00",
+      "effective_url": "https://archive.ics.uci.edu/static/public/194/wall+following+robot+navigation+data.zip",
+      "http_status": 200,
+      "http_content_type": null,
+      "http_content_length": null,
+      "http_date": "Thu, 26 Nov 2026 17:06:59 GMT",
+      "etag": null,
+      "acquired_at_beijing": "2026-11-27T01:08:19.171+08:00",
+      "raw_path": "study/raw/Robot.zip",
+      "archive_size_bytes": 954168,
+      "archive_sha256": "7c1a3838be678585570fa7fa675217ee626b3aa277bb187dde627418b5e95ed2",
+      "member": "sensor_readings_24.data",
+      "member_size_bytes": 875878,
+      "member_sha256": "6e9728dedef8b35e31ba0be11aea85aa53bd248ab33652777df81b95a4cc8c00",
+      "archive_members": [
+        "AllData.zip",
+        "Wall-Following_Robot_Navigation.zip",
+        "Wall-following.names",
+        "sensor_readings_2.data",
+        "sensor_readings_24.data",
+        "sensor_readings_4.data"
+      ],
+      "status": "PASS"
+    },
+    {
+      "task": "WiFi",
+      "uci_id": 422,
+      "requested_url": "https://archive.ics.uci.edu/static/public/422/wireless+indoor+localization.zip",
+      "requested_at_beijing": "2026-11-27T01:06:59.383+08:00",
+      "effective_url": "https://archive.ics.uci.edu/static/public/422/wireless+indoor+localization.zip",
+      "http_status": 200,
+      "http_content_type": null,
+      "http_content_length": null,
+      "http_date": "Thu, 26 Nov 2026 17:06:59 GMT",
+      "etag": null,
+      "acquired_at_beijing": "2026-11-27T01:07:03.654+08:00",
+      "raw_path": "study/raw/WiFi.zip",
+      "archive_size_bytes": 62140,
+      "archive_sha256": "afb3e4f3674409642e6606e14faf4cb66edc3a8c74034839f1cee4e017c59a4e",
+      "member": "wifi_localization.txt",
+      "member_size_bytes": 62000,
+      "member_sha256": "2ae62faa28071e47b875d6bb64175238574a8d1366d1b64ab355bc1c87220294",
+      "archive_members": [
+        "wifi_localization.txt"
+      ],
+      "status": "PASS"
+    },
+    {
+      "task": "Accent",
+      "uci_id": 518,
+      "requested_url": "https://archive.ics.uci.edu/static/public/518/speaker+accent+recognition.zip",
+      "requested_at_beijing": "2026-11-27T01:06:59.384+08:00",
+      "effective_url": "https://archive.ics.uci.edu/static/public/518/speaker+accent+recognition.zip",
+      "http_status": 200,
+      "http_content_type": null,
+      "http_content_length": null,
+      "http_date": "Thu, 26 Nov 2026 17:06:58 GMT",
+      "etag": null,
+      "acquired_at_beijing": "2026-11-27T01:07:46.112+08:00",
+      "raw_path": "study/raw/Accent.zip",
+      "archive_size_bytes": 616548,
+      "archive_sha256": "88f856cd83d52c51914d8e740e07d14d3d3ba875e1814813a95110515dba9d3e",
+      "member": "accent-mfcc-data-1.csv",
+      "member_size_bytes": 71076,
+      "member_sha256": "f23ce6ae82578895e7e6a5d3cbe49b2d27423782f568b3d5ff11bdd66cf27b60",
+      "archive_members": [
+        "accent-mfcc-data-1.csv",
+        "ES-M-1-1.wav",
+        "FR-F-1-9.wav",
+        "GE-M-1-12.wav",
+        "IT-F-1-1.wav",
+        "UK-F-2-11.wav",
+        "US-F-2-9.wav",
+        "US-F-4-1.wav",
+        "US-M-2-3.wav",
+        "US-M-2-7.wav",
+        "US-M-5-9.wav"
+      ],
+      "status": "PASS"
+    }
+  ],
+  "target_values_decoded": 0
+}

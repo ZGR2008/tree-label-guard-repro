@@ -1,0 +1,61 @@
+{
+  "status": "PASS",
+  "verification": "fresh execution of the parameterized source against sealed research evidence",
+  "started_at_beijing": "2026-11-27T11:05:08.758+08:00",
+  "finished_at_beijing": "2026-11-27T11:05:20.980+08:00",
+  "python_version": "3.13.2 (tags/v3.13.2:4f8bb39, Feb  4 2025, 15:23:48) [MSC v.1942 64 bit (AMD64)]",
+  "runtime_versions": {
+    "numpy": "2.5.4",
+    "scipy": "1.18.1",
+    "scikit-learn": "1.7.2",
+    "joblib": "1.6.0",
+    "threadpoolctl": "3.8.0",
+    "psutil": "7.1.3"
+  },
+  "run_using_archived_guard": true,
+  "fit_scope": "all 16 fixed partitions and five tree seeds with public data inputs",
+  "used_private_glass_input_or_tree_reference_for_fitting": false,
+  "original_seed_verification_scope": {
+    "predictions": 32,
+    "public_native_field_arrays_with_padding": 30
+  },
+  "new_snapshots_matching_archived_sensitivity_arrays_byte_for_byte": 160,
+  "new_snapshots_matching_archived_full_native_node_storage_including_padding": 160,
+  "node_ledger_rows_checked": 10042,
+  "paired_prediction_rows_checked": 97855,
+  "uncompressed_csv_content_matches_release": {
+    "unscored_predictions.csv.gz": true,
+    "node_ledger.csv.gz": true,
+    "training_labels_weights.csv.gz": true
+  },
+  "identical_scored_files": {
+    "table_s5.csv": true,
+    "split_metrics.csv": true,
+    "task_seed_accuracy.csv": true,
+    "baseline_reference_checks.json": true,
+    "query_labels.csv.gz": true
+  },
+  "fit_process": {
+    "exit_code": 0,
+    "stderr_empty": true,
+    "elapsed_seconds": 10.504
+  },
+  "score_process": {
+    "exit_code": 0,
+    "stderr_empty": true,
+    "elapsed_seconds": 0.7
+  },
+  "released_offline_score_process": {
+    "exit_code": 0,
+    "stderr_empty": true,
+    "elapsed_seconds": 0.703
+  },
+  "sealed_original_evidence_manifest_sha256": "c542968b442f3e0c691da2815d056218f9feb31e87cacd295fc8bf29c8eab917",
+  "verified_source_sha256": {
+    "common.py": "860274747f12cb6b063645ea3eef33f4f5037b5d7ed3bcd70e90807efd2b0f92",
+    "fit_sensitivity.py": "beb39347bd5cb2b2ee7886a171e7e72c03df53177633e90c7237227daf0d1515",
+    "frozen_bindings.json": "1d5edfd2f4fb71fd3f1a832b6574b7a51593836daf47f3df9f1a154a900380a8",
+    "native_support.py": "e986a63756b82bde93d64dc64f3a030b5020f5f1a3086bdb05afbf1ed128810c",
+    "score_sensitivity.py": "2fde5fe124495bb454b519349fb80e55ece607f811dc383f485d605c6abecf4f"
+  }
+}

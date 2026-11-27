@@ -1,0 +1,158 @@
+{
+  "historical_limit": "original provenance recorded versions and the Semi-CART hash, not historical sklearn binary hashes; present binaries compared to the official frozen-version wheel",
+  "installed_files": {
+    "tree/_classes.py": {
+      "path": "[historical workstation path omitted]",
+      "record_and_official_wheel_exact": true,
+      "sha256": "60f03b8bde2da71e05cdfaca7350b840240a88da2d7e54e7f5a86934aea7b827"
+    },
+    "tree/_criterion.cp313-win_amd64.pyd": {
+      "path": "[historical workstation path omitted]",
+      "record_and_official_wheel_exact": true,
+      "sha256": "83de37a2fdfbda03080c52137ebbb11f250992c45bcb4958ed63ad14a255abfd"
+    },
+    "tree/_criterion.pyx": {
+      "path": "[historical workstation path omitted]",
+      "record_and_official_wheel_exact": true,
+      "sha256": "e9b37a7566a95d476eebb75c3a53712fc9526ecca63870929bfc9936101d9007"
+    },
+    "tree/_partitioner.cp313-win_amd64.pyd": {
+      "path": "[historical workstation path omitted]",
+      "record_and_official_wheel_exact": true,
+      "sha256": "6010ae2cddb1b4aa8973216300ab02cfef38152226790ad2a8d89f4f0f4cf309"
+    },
+    "tree/_partitioner.pxd": {
+      "path": "[historical workstation path omitted]",
+      "record_and_official_wheel_exact": true,
+      "sha256": "85129f0de3070321f756e33f13a649235173f74c04608ace5b9dff66d6174adb"
+    },
+    "tree/_partitioner.pyx": {
+      "path": "[historical workstation path omitted]",
+      "record_and_official_wheel_exact": true,
+      "sha256": "644e1368c472a0441ebe64eaba803698fac14c1c136f5df8adb9586ce121cdd5"
+    },
+    "tree/_splitter.cp313-win_amd64.pyd": {
+      "path": "[historical workstation path omitted]",
+      "record_and_official_wheel_exact": true,
+      "sha256": "308bf9bdc046726086a68a1be0577b5ce53a7730c7aca4e702515e6ea812df28"
+    },
+    "tree/_splitter.pyx": {
+      "path": "[historical workstation path omitted]",
+      "record_and_official_wheel_exact": true,
+      "sha256": "e0d29ab75293d86d6ae7bb0ec1ab38b5e8838363a212653ae14d8924b0cfa832"
+    },
+    "tree/_tree.cp313-win_amd64.pyd": {
+      "path": "[historical workstation path omitted]",
+      "record_and_official_wheel_exact": true,
+      "sha256": "74cb94cde562a9ec1f645725a9ebde36b1e0a51bf3c79f0b89c522cce11c8c64"
+    },
+    "tree/_tree.pxd": {
+      "path": "[historical workstation path omitted]",
+      "record_and_official_wheel_exact": true,
+      "sha256": "f9ce438934b119baaee34990eb64c1770300a8e49bf233e68d5b9a5074d15e2b"
+    },
+    "tree/_tree.pyx": {
+      "path": "[historical workstation path omitted]",
+      "record_and_official_wheel_exact": true,
+      "sha256": "d4b5ed0a2ff169e1f71603da8f15738d972caf76fed9227a6e8af19052aaec64"
+    },
+    "tree/_utils.cp313-win_amd64.pyd": {
+      "path": "[historical workstation path omitted]",
+      "record_and_official_wheel_exact": true,
+      "sha256": "9d9b53a93af15684d22fb6317bf0be02c30ea5f65419eb60135d724a81e6bb31"
+    },
+    "tree/_utils.pyx": {
+      "path": "[historical workstation path omitted]",
+      "record_and_official_wheel_exact": true,
+      "sha256": "c1e80f1bb2fec462695d90710717e96c8952395e4a0d31d4c570b6888a27e361"
+    },
+    "utils/_random.cp313-win_amd64.pyd": {
+      "path": "[historical workstation path omitted]",
+      "record_and_official_wheel_exact": true,
+      "sha256": "35e6310cb388894abe7c3574b1699a7f2897ea7e83f17bca86450c838afb27c3"
+    },
+    "utils/_random.pxd": {
+      "path": "[historical workstation path omitted]",
+      "record_and_official_wheel_exact": true,
+      "sha256": "d25e4ddf7935cbf0a6b3e41a387d76c96ca64fffb6148ee7ab5a1b082a5e287d"
+    }
+  },
+  "official_wheel": {
+    "filename": "scikit_learn-1.7.2-cp313-cp313-win_amd64.whl",
+    "index": "https://pypi.org/pypi/scikit-learn/1.7.2/json",
+    "sha256": "63a9afd6f7b229aad94618c01c252ce9e6fa97918c5ca19c9a17a087d819440c",
+    "url": "https://files.pythonhosted.org/packages/a7/c7/03000262759d7b6f38c836ff9d512f438a70d8a8ddae68ee80de72dcfb63/scikit_learn-1.7.2-cp313-cp313-win_amd64.whl"
+  },
+  "os": "Windows-11-10.0.26100-SP0",
+  "python": {
+    "base": "D:",
+    "executable": "[historical workstation path omitted]",
+    "sha256": "d70fced7f461f38f9f224d8673fb74e96e4facb4283ff4e8697543b457fea8a0"
+  },
+  "semicart": "1.0.0",
+  "time": "2026-11-23T13:12:51.438+08:00",
+  "versioned_sources": {
+    "tree/_classes.py": {
+      "installed_sha256": "60f03b8bde2da71e05cdfaca7350b840240a88da2d7e54e7f5a86934aea7b827",
+      "official_sha256": "0f282a47534a1f144c1022e7f3cf0d4e717b297db51c9e64835070038b48bbd8",
+      "official_url": "https://raw.githubusercontent.com/scikit-learn/scikit-learn/1.7.2/sklearn/tree/_classes.py",
+      "same_text_after_CRLF_normalization": true
+    },
+    "tree/_criterion.pyx": {
+      "installed_sha256": "e9b37a7566a95d476eebb75c3a53712fc9526ecca63870929bfc9936101d9007",
+      "official_sha256": "ba38df240527276cb6ae91e225ee71ba686e2c2e52d5e4aa4f2166a7210b376f",
+      "official_url": "https://raw.githubusercontent.com/scikit-learn/scikit-learn/1.7.2/sklearn/tree/_criterion.pyx",
+      "same_text_after_CRLF_normalization": true
+    },
+    "tree/_partitioner.pxd": {
+      "installed_sha256": "85129f0de3070321f756e33f13a649235173f74c04608ace5b9dff66d6174adb",
+      "official_sha256": "5a57f590816215eca4ceb3b56185ce70677f459c275133b86174f034255f5cd0",
+      "official_url": "https://raw.githubusercontent.com/scikit-learn/scikit-learn/1.7.2/sklearn/tree/_partitioner.pxd",
+      "same_text_after_CRLF_normalization": true
+    },
+    "tree/_partitioner.pyx": {
+      "installed_sha256": "644e1368c472a0441ebe64eaba803698fac14c1c136f5df8adb9586ce121cdd5",
+      "official_sha256": "0afa6d0cdb6bf85ed6907b8e9343d537c51238073343e53d8db986fa80883a1b",
+      "official_url": "https://raw.githubusercontent.com/scikit-learn/scikit-learn/1.7.2/sklearn/tree/_partitioner.pyx",
+      "same_text_after_CRLF_normalization": true
+    },
+    "tree/_splitter.pyx": {
+      "installed_sha256": "e0d29ab75293d86d6ae7bb0ec1ab38b5e8838363a212653ae14d8924b0cfa832",
+      "official_sha256": "1a3d01fa1014f9304a8bdd0c47066ef7f597cbcbf4950a273688a76f54256ae1",
+      "official_url": "https://raw.githubusercontent.com/scikit-learn/scikit-learn/1.7.2/sklearn/tree/_splitter.pyx",
+      "same_text_after_CRLF_normalization": true
+    },
+    "tree/_tree.pxd": {
+      "installed_sha256": "f9ce438934b119baaee34990eb64c1770300a8e49bf233e68d5b9a5074d15e2b",
+      "official_sha256": "d33ed6a6955b3b26fed643afd1e2923ba881af24a89e585271a3e37ff61696cc",
+      "official_url": "https://raw.githubusercontent.com/scikit-learn/scikit-learn/1.7.2/sklearn/tree/_tree.pxd",
+      "same_text_after_CRLF_normalization": true
+    },
+    "tree/_tree.pyx": {
+      "installed_sha256": "d4b5ed0a2ff169e1f71603da8f15738d972caf76fed9227a6e8af19052aaec64",
+      "official_sha256": "80a94fdac185c302979b7052f241e815700c3e155ccf22e9dea1415fd1b5ae73",
+      "official_url": "https://raw.githubusercontent.com/scikit-learn/scikit-learn/1.7.2/sklearn/tree/_tree.pyx",
+      "same_text_after_CRLF_normalization": true
+    },
+    "tree/_utils.pyx": {
+      "installed_sha256": "c1e80f1bb2fec462695d90710717e96c8952395e4a0d31d4c570b6888a27e361",
+      "official_sha256": "93ebe2357c12a2267c5def92f41c72055216416f2716e37a4c89d5a432550830",
+      "official_url": "https://raw.githubusercontent.com/scikit-learn/scikit-learn/1.7.2/sklearn/tree/_utils.pyx",
+      "same_text_after_CRLF_normalization": true
+    },
+    "utils/_random.pxd": {
+      "installed_sha256": "d25e4ddf7935cbf0a6b3e41a387d76c96ca64fffb6148ee7ab5a1b082a5e287d",
+      "official_sha256": "ffdb0ec20982c50deb242bd53e995cec527eda22605d9c5e537abc6e8da85d71",
+      "official_url": "https://raw.githubusercontent.com/scikit-learn/scikit-learn/1.7.2/sklearn/utils/_random.pxd",
+      "same_text_after_CRLF_normalization": true
+    }
+  },
+  "versions": {
+    "joblib": "1.6.0",
+    "numpy": "2.5.4",
+    "python": "3.13.2",
+    "scikit-learn": "1.7.2",
+    "scipy": "1.18.1",
+    "threadpoolctl": "3.8.0"
+  }
+}

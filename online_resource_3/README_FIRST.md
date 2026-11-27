@@ -1,0 +1,5 @@
+# Online Resource 3. Replaying a single pure-node search in Glass
+
+The [case inputs](support/case_input/), [tree and state records](run/) and [scored outcomes](score/) accompany the Glass intervention. With Python and NumPy, run `python -B -X utf8 verify_case.py` from this directory. The check routes records through the saved trees and verifies sealed predictions and original outcomes. The [public archive](ESM_3_public.zip) supplies the same case to Online Resource 4.
+
+The [provenance record](PUBLIC_PROVENANCE.json) identifies four metadata records with path substitutions and lists their original and public digests. Preparation and scoring scripts use public input names. The [original protocol](protocol.md) and [English translation](protocol_en.md) retain their recorded bytes. The public verifier checks the released records. The original native fitting workflow uses the matching archived Windows environment. The [Glass dataset](https://doi.org/10.24432/C5WW2P) is attributed to B. German and distributed under CC BY 4.0. See the repository's third-party notices.

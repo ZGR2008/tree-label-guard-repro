@@ -1,0 +1,65 @@
+{
+  "status": "SEALED_SOURCE_ONLY",
+  "sealed_at_beijing": "2026-11-27T01:09:39.195+08:00",
+  "protocol_sha256": "f531642e28583e6ff0296ff15d2c7d8fd2be7c5900cd2549f1a5d8cbed2565de",
+  "group_seal_sha256": "f80343cba2b86f15385a3383ffc32c9b2b0bf2fa75672d58dd11912d95beb372",
+  "guard": "Only the independent scorer may decode query truth, after validating the complete prediction and execution seal and receiving scoring authorization.",
+  "row_ids": "Zero-based original observation order in the one designated member. A header is not an observation. Blank lines are not rows. No row sorting or filter beyond blank lines.",
+  "tasks": {
+    "Robot": {
+      "raw_path": "study/raw/Robot.zip",
+      "archive_sha256": "7c1a3838be678585570fa7fa675217ee626b3aa277bb187dde627418b5e95ed2",
+      "member": "sensor_readings_24.data",
+      "member_sha256": "6e9728dedef8b35e31ba0be11aea85aa53bd248ab33652777df81b95a4cc8c00",
+      "N": 5456,
+      "K": 4,
+      "separator": "comma",
+      "header": false,
+      "row_width": 25,
+      "target_index": 24,
+      "label_mode": "ascii_mapping_casefold",
+      "label_map": {
+        "Move-Forward": 0,
+        "Sharp-Right-Turn": 1,
+        "Slight-Left-Turn": 2,
+        "Slight-Right-Turn": 3
+      }
+    },
+    "WiFi": {
+      "raw_path": "study/raw/WiFi.zip",
+      "archive_sha256": "afb3e4f3674409642e6606e14faf4cb66edc3a8c74034839f1cee4e017c59a4e",
+      "member": "wifi_localization.txt",
+      "member_sha256": "2ae62faa28071e47b875d6bb64175238574a8d1366d1b64ab355bc1c87220294",
+      "N": 2000,
+      "K": 4,
+      "separator": "ascii_whitespace",
+      "header": false,
+      "row_width": 8,
+      "target_index": 7,
+      "label_mode": "ascii_integer_identity",
+      "label_map": null
+    },
+    "Accent": {
+      "raw_path": "study/raw/Accent.zip",
+      "archive_sha256": "88f856cd83d52c51914d8e740e07d14d3d3ba875e1814813a95110515dba9d3e",
+      "member": "accent-mfcc-data-1.csv",
+      "member_sha256": "f23ce6ae82578895e7e6a5d3cbe49b2d27423782f568b3d5ff11bdd66cf27b60",
+      "N": 329,
+      "K": 6,
+      "separator": "comma",
+      "header": true,
+      "row_width": 13,
+      "target_index": 0,
+      "label_mode": "ascii_mapping_upper",
+      "label_map": {
+        "ES": 0,
+        "FR": 1,
+        "GE": 2,
+        "IT": 3,
+        "UK": 4,
+        "US": 5
+      }
+    }
+  },
+  "target_values_decoded": 0
+}

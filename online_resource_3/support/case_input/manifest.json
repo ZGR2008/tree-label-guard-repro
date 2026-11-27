@@ -1,0 +1,51 @@
+{
+  "time": "2026-11-23T13:12:45.488+08:00",
+  "previous_protocol_time": "2026-11-23T12:51:08.281+08:00",
+  "previous_prediction_seal": "ecdb3b8b14fd1e1e31877acb729db8bfcec2e291fad8275897092dfa780b676b",
+  "files": {
+    "train.csv": {
+      "origin": "inputs/Glass/20261127/train.csv",
+      "sha256": "df7af5963c459e2e9734039a1a981e6ba3715df598953c075c3474b341c22be1"
+    },
+    "query.csv": {
+      "origin": "inputs/Glass/20261127/query.csv",
+      "sha256": "21d71ba826a6ebd39247de9bf70fbdf2adaa25c0af679006261b1ecd3880506c"
+    },
+    "members.csv": {
+      "origin": "inputs/Glass/20261127/members.csv",
+      "sha256": "3eb832cfe5ba61c82764a5df54e8ab31b5898b7c3db540cf1d0a9f66177f680c"
+    },
+    "scaler.json": {
+      "origin": "blind/Glass/20261127/scaler.json",
+      "sha256": "657c46051a1d5e88dbc8f2c29f652072df2b03d328c30b7c5ef6d10f5e05c915"
+    },
+    "provenance.json": {
+      "origin": "blind/Glass/20261127/provenance.json",
+      "sha256": "6eafce0f2554ba449f8da5506ad29fb32ec4961cd688c6c74613f651d9077001"
+    },
+    "timing_weights.csv": {
+      "origin": "blind/Glass/20261127/timing_weights.csv",
+      "sha256": "1d842267cd7d575c1946bd5433952238d33e2e82cfa867890547edbe505c7a43"
+    },
+    "branch_snapshot.npz": {
+      "origin": "blind/Glass/20261127/branch_snapshot.npz",
+      "sha256": "0c4f31f851fa83dc2ed55ab402fcf464a746b3e677a7fa105122e9324297cea6"
+    },
+    "weights.csv": {
+      "origin": "blind/Glass/20261127/weights.csv",
+      "sha256": "7829dca595d2fc89300c21f9ce27a684cc28d4208e1222d22f4dfd6315051f89"
+    },
+    "neighbours.csv": {
+      "origin": "blind/Glass/20261127/neighbours.csv",
+      "sha256": "d0d728a7e093af9af51528f1e3a78509ae84aa605a3a73d3a21d25991780753a"
+    },
+    "predictions.csv": {
+      "origin": "blind/Glass/20261127/predictions.csv",
+      "sha256": "6062c97ac922c05724b5c9512de171b77fb75cb7fb2d2e4cd3938ca2bd745522"
+    }
+  },
+  "source_wheel_sha256": "e134760d2240e8b60d0988d209d38a71b5d1972b90cc7090c13a88a36846e35a",
+  "archived_traces": "structure, thresholds, class and predictions; internal sample order, impurity traces and RNG states were not serialized",
+  "old_effects": "external results, already seen; no score key included",
+  "data_license": "Glass: B. German (1987), UCI, CC BY 4.0, https://doi.org/10.24432/C5WW2P"
+}

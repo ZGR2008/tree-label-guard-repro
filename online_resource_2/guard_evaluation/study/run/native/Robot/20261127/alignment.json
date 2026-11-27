@@ -1,0 +1,28 @@
+{
+  "task": "Robot",
+  "seed": 20261127,
+  "official_control_bitwise": true,
+  "different_field_arrays": [],
+  "query_predictions_identical": true,
+  "node_storage": {
+    "aligned": true,
+    "identical": true,
+    "padding_only": false,
+    "different_bytes": 0
+  },
+  "compared_field_arrays": [
+    "B1_children_left",
+    "B1_children_right",
+    "B1_feature",
+    "B1_threshold",
+    "B1_impurity",
+    "B1_n_node_samples",
+    "B1_weighted_n_node_samples",
+    "B1_value",
+    "B1_missing_go_to_left",
+    "B1_classes",
+    "state_values",
+    "state_max_depth",
+    "state_node_count"
+  ]
+}

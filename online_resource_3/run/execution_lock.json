@@ -1,0 +1,12 @@
+{
+  "timestamp": "2026-11-23T13:45:52.159+08:00",
+  "code_sha256": {
+    "whole_tree.py": "eb3f410af2b87d48e55c4cfe72334b17b5f953622371ce6a1df3d827f6c23108",
+    "run_case.py": "f497438565364a117293f6cfb986dd06bc594bb9dbf1fb9aa7b8756b27400ee1",
+    "protocol.md": "8a607515466b735d106c465cc73f95fcb80ca32e93352759f27572c32718a4ec"
+  },
+  "split": 20261127,
+  "tree_seed": 20261123,
+  "threshold_selection": "none",
+  "check_labels_opened": false
+}

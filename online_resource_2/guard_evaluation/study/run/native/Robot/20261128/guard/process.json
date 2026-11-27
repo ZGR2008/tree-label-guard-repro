@@ -1,0 +1,17 @@
+{
+  "command": [
+    "<REFERENCE_PYTHON>/Scripts/python.exe",
+    "-B",
+    "-X",
+    "utf8",
+    "r5/tools/native_worker.py",
+    "Robot",
+    "20261128",
+    "guard",
+    "r5/study/inputs/Robot/20261128.npz",
+    "cdf220cb62505d1be12b76064222bd2e6bc0425c33c875ed71fe4a744999b603",
+    "r5/study/run/native/Robot/20261128/guard",
+    "0"
+  ],
+  "exit_code": 0
+}

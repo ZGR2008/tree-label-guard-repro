@@ -1,0 +1,109 @@
+{
+  "lock_status": "LOCKED_BEFORE_SUBSET_EXECUTION",
+  "locked_at_bjt": "2026-11-27T09:55:18.523+08:00",
+  "case": "Glass split 20261127",
+  "target_path": "LLR",
+  "target_event_reference_one_based": 29,
+  "target_ordered_training_row_ids": [
+    104,
+    113,
+    111,
+    108,
+    105
+  ],
+  "target_class": 2,
+  "target_retained_as_leaf": true,
+  "tree_seed": 20261123,
+  "source_package_sha256": "ed228abde9662d5c8194cefb7233fe12c46257d9034bee565f2541dfe10ecf7a",
+  "source_members": {
+    "protocol.md": "8a607515466b735d106c465cc73f95fcb80ca32e93352759f27572c32718a4ec",
+    "protocol_lock.json": "95a6316a5f93da1b1a25d1b31378c5a57fe2cae809735877d06655b4230baa07",
+    "whole_tree.py": "eb3f410af2b87d48e55c4cfe72334b17b5f953622371ce6a1df3d827f6c23108",
+    "run_case.py": "f497438565364a117293f6cfb986dd06bc594bb9dbf1fb9aa7b8756b27400ee1",
+    "support/source_replay.py": "78f9614b8f32886a729fc5069ce3a5b7fca965049f4de32914afa6c546f2411c",
+    "support/libcase.py": "925eaa109faef67b40c0906c8b9e4d41ed511aee9e3363d56a3b9b17bd243b1f",
+    "support/sources/environment.json": "3456ae79328140639c7bf16114e1ec826db71b1df406c29bdaacd5de1edb41b7",
+    "run/tree_A.json": "f3bab6ed3ceb28bdd90c148bdcb6b22d4169dc1dd5c676477925e235bde30c4d",
+    "run/tree_B.json": "dbbdbadbefb72a332691710ee0ed97ac0763719908071cd1cc948b5792d3ae30",
+    "run/tree_C.json": "b017f0c99104c4ec76cd7069f591781e908adb6873bb0a4721f02134e7224445",
+    "run/tree_undo.json": "d1807d584ed3d29bd4980a2a7587d7dfd9ca7c59fa61e8fa8f0ea7082c1dd4cf",
+    "run/predictions_sealed.csv": "5b278de13f9f40ef41bef1066e39da4668b1b557e81112d991a4f33bfa6b3281",
+    "run/structure_by_path.csv": "88c664438b6e4d149a608664ae587152d52b28b60e8ed07669e54a2ab3ccf0f6"
+  },
+  "executing_script_sha256": "c0b618b8feb5074b5a8f8b71daf46e8e083c19fbbc529cb82ffe5adf45ec9d5c",
+  "groups": {
+    "prng": [
+      "rng"
+    ],
+    "feature_state": [
+      "features",
+      "constant_slots"
+    ],
+    "sample_order": [
+      "sample_ids"
+    ]
+  },
+  "combinations": [
+    {
+      "run": "none",
+      "copied_from_shadow": []
+    },
+    {
+      "run": "prng",
+      "copied_from_shadow": [
+        "prng"
+      ]
+    },
+    {
+      "run": "feature_state",
+      "copied_from_shadow": [
+        "feature_state"
+      ]
+    },
+    {
+      "run": "sample_order",
+      "copied_from_shadow": [
+        "sample_order"
+      ]
+    },
+    {
+      "run": "prng+feature_state",
+      "copied_from_shadow": [
+        "prng",
+        "feature_state"
+      ]
+    },
+    {
+      "run": "prng+sample_order",
+      "copied_from_shadow": [
+        "prng",
+        "sample_order"
+      ]
+    },
+    {
+      "run": "feature_state+sample_order",
+      "copied_from_shadow": [
+        "feature_state",
+        "sample_order"
+      ]
+    },
+    {
+      "run": "joint",
+      "copied_from_shadow": [
+        "prng",
+        "feature_state",
+        "sample_order"
+      ]
+    }
+  ],
+  "controls": [
+    "First reproduce original A, B, joint C and undo with the unchanged pinned replay.",
+    "Compare their complete node and boundary records to the originals in Online Resource 3.",
+    "The no-copy shadow run must reproduce B and the all-copy run must reproduce C."
+  ],
+  "assignment_rule": "Build a fresh tree from the same initial data and seed. Hold the registered target as a leaf. Run reference subtree computations in isolated shadow state. At exit leave original container identities and the pending outside stack unchanged. Restore chosen mutable components from the shadow. Retain skip values for the unchosen components before resuming any outside search.",
+  "query_endpoint": "Count exact prediction matches against A on all 106 fixed queries. Do not open query labels.",
+  "split_endpoint": "Anchor the five outside paths where archived B changes the split definition on the same training membership relative to A. Require the same path, exact original member set, feature and binary64 threshold as A for each recovered decision.",
+  "cross_validation": "Also report all outside structural decisions and exact later trace matches against A.",
+  "minimality_rule": "Inclusion-minimal successful subsets among the eight prespecified combinations. Success requires 106/106 reference predictions and recovery of all five exact anchored outside split definitions."
+}

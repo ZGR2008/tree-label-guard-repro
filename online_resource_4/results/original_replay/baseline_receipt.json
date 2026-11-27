@@ -1,0 +1,61 @@
+{
+  "completed": "2026-11-27T09:55:29.600+08:00",
+  "status": "PASS",
+  "node_total": 65,
+  "native_B1_paths_matched": 65,
+  "leaf_count": 33,
+  "queries_matched": 106,
+  "first_structure_mismatch": null,
+  "unmatched_query_ids": [],
+  "corroboration_prior_native_2u": {
+    "archived_probe_impurity_equal": 65,
+    "archived_probe_twice_node_weight": 65,
+    "archived_probe_class_fractions": 65
+  },
+  "weight_sha256_float64_le": "7d3650232a1e0e91844f006ccf0df3a3e5187cc55b29468ab6e7d2e7df89e247",
+  "original_integer_weight_sha256_float64_le": "5c4e867c22809ca3886892881cbea9b9d7b4a15f9cdd42e3fcd7bf2419d8c178",
+  "old_disagreement_ids": [
+    2,
+    13,
+    27,
+    107,
+    119,
+    126,
+    128,
+    187,
+    190
+  ],
+  "construction_events_one_based": {
+    "target_B1": 29,
+    "target_integer": 29,
+    "ID2_first_differing_split_path": "LRRRLLR",
+    "ID2_step_one_based": 8,
+    "ID2_split_event_B1": 50,
+    "ID2_split_event_integer": 48
+  },
+  "collapse_prediction_only": {
+    "target_leaves": [
+      {
+        "path": "LLRL",
+        "event": 30,
+        "class": 2
+      },
+      {
+        "path": "LLRR",
+        "event": 31,
+        "class": 2
+      }
+    ],
+    "entering_query_ids": [
+      109,
+      110,
+      112,
+      184
+    ],
+    "changed_ids": [],
+    "denominator": 106
+  },
+  "archived_unavailable": "Original B1 criterion registers, RNG and in-node permutation were not serialized. Native comparisons are structures/predictions/members from archived splits. The prior native 2u record corroborates numerical paths.",
+  "seconds": 0.04492269999173004,
+  "check_labels_opened": false
+}

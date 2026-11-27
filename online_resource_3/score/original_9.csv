@@ -1,0 +1,10 @@
+row_id,actual,A,B,C,undo,integer,old_group,B_disposition,B_correct,C_disposition,C_correct
+2,1,1,1,1,1,2,D9,kept_B1,1,kept_B1,1
+13,1,2,1,2,2,1,D9,toward_integer,1,kept_B1,0
+27,1,1,1,1,1,2,D9,kept_B1,1,kept_B1,1
+107,2,1,1,1,1,5,D9,kept_B1,0,kept_B1,0
+119,2,2,1,2,2,1,D9,toward_integer,0,kept_B1,1
+126,2,2,2,2,2,1,D9,kept_B1,1,kept_B1,1
+128,2,7,2,7,7,2,D9,toward_integer,1,kept_B1,0
+187,7,5,5,5,5,1,D9,kept_B1,0,kept_B1,0
+190,7,1,1,1,1,5,D9,kept_B1,0,kept_B1,0

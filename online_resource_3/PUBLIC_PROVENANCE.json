@@ -1,0 +1,59 @@
+{
+  "case": "Glass split 20261127",
+  "historical_archive": "Original Glass supplementary archive",
+  "historical_archive_sha256": "ed228abde9662d5c8194cefb7233fe12c46257d9034bee565f2541dfe10ecf7a",
+  "redacted_members": {
+    "support/case_input/provenance.json": {
+      "changed_fields": [
+        "/files_opened_for_inputs/0",
+        "/files_opened_for_inputs/1",
+        "/files_opened_for_inputs/2",
+        "/files_opened_for_inputs/3",
+        "/files_opened_for_inputs/4"
+      ],
+      "historical_sha256": "6eafce0f2554ba449f8da5506ad29fb32ec4961cd688c6c74613f651d9077001",
+      "public_sha256": "11f8ffc6e6280ebfee5efc8ad61fa6acbd4df85ee37050338340200260f0de82"
+    },
+    "support/sources/environment.json": {
+      "changed_fields": [
+        "/python/executable",
+        "/installed_files/tree/_classes.py/path",
+        "/installed_files/tree/_criterion.pyx/path",
+        "/installed_files/tree/_splitter.pyx/path",
+        "/installed_files/tree/_tree.pyx/path",
+        "/installed_files/tree/_partitioner.pyx/path",
+        "/installed_files/tree/_partitioner.pxd/path",
+        "/installed_files/tree/_utils.pyx/path",
+        "/installed_files/utils/_random.pxd/path",
+        "/installed_files/tree/_tree.pxd/path",
+        "/installed_files/tree/_tree.cp313-win_amd64.pyd/path",
+        "/installed_files/tree/_splitter.cp313-win_amd64.pyd/path",
+        "/installed_files/tree/_criterion.cp313-win_amd64.pyd/path",
+        "/installed_files/tree/_partitioner.cp313-win_amd64.pyd/path",
+        "/installed_files/tree/_utils.cp313-win_amd64.pyd/path",
+        "/installed_files/utils/_random.cp313-win_amd64.pyd/path"
+      ],
+      "historical_sha256": "3456ae79328140639c7bf16114e1ec826db71b1df406c29bdaacd5de1edb41b7",
+      "public_sha256": "e6196f33254e46fe119c7f7a252b53a417b2b1a25e452aad3022ebd009b6807a"
+    },
+    "protocol_lock.json": {
+      "changed_fields": [
+        "/source_archive"
+      ],
+      "historical_sha256": "95a6316a5f93da1b1a25d1b31378c5a57fe2cae809735877d06655b4230baa07",
+      "public_sha256": "3c7c7aebf29a3b8a7386057a39b6b70e84263e741df09940619a87cde95faae4"
+    },
+    "score/score.json": {
+      "changed_fields": [
+        "/label_source"
+      ],
+      "historical_sha256": "77cd010454c2c9282f8ae89f6e33a576dca0774b1b713107b92fc28b23b9ed6a",
+      "public_sha256": "2173071d7795bc4abc873c2b191c681e5786e69a87b262a13201ad81311c70c5"
+    }
+  },
+  "retained_historical_protocol_sha256": {
+    "protocol.md": "8a607515466b735d106c465cc73f95fcb80ca32e93352759f27572c32718a4ec",
+    "protocol_en.md": "bde6255b281e73f109d873c7d83067096a66b157b226d8d857c449f7bf3fa169"
+  },
+  "scope": "Public copies replace path metadata in the four named records. Their original and public digests are recorded. Numerical inputs, trees, state records and prediction tables retain their original bytes."
+}

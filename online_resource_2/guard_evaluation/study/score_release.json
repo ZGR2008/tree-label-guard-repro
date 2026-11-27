@@ -1,0 +1,14 @@
+{
+  "status": "PASS",
+  "authorized_at_utc8": "2026-11-27T01:14:13.401+08:00",
+  "prediction_seal_sha256": "868d712691b7c8a24257fd3d44c11d2c8a1ddbdf22c87cc42b17698936aee1c1",
+  "artifacts_rehashed": 455,
+  "unblinded": false,
+  "query_appearances": 19465,
+  "native_node_rows": 2831,
+  "split_backend_units": 45,
+  "full_timings": 810,
+  "tree_timings": 810,
+  "aligned_splits": 15,
+  "including_struct_padding_identical": 15
+}

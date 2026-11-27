@@ -1,0 +1,17 @@
+{
+  "command": [
+    "<REFERENCE_PYTHON>/Scripts/python.exe",
+    "-B",
+    "-X",
+    "utf8",
+    "r5/tools/native_worker.py",
+    "WiFi",
+    "20261124",
+    "control",
+    "r5/study/inputs/WiFi/20261124.npz",
+    "06afe06a6388982fae85ddf692ce5c28b222f66f48116468fbd819fcbdd0f277",
+    "r5/study/run/native/WiFi/20261124/control",
+    "0"
+  ],
+  "exit_code": 0
+}

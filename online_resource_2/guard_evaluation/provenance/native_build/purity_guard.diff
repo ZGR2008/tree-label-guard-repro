@@ -1,0 +1,72 @@
+--- sklearn-1.7.2/sklearn/tree/_tree.pyx
++++ guard/sklearn/tree/_tree.pyx
+@@ -7,7 +7,7 @@
+ from libc.string cimport memcpy
+ from libc.string cimport memset
+ from libc.stdint cimport INTPTR_MAX
+-from libc.math cimport isnan
++from libc.math cimport isnan, isfinite
+ from libcpp.vector cimport vector
+ from libcpp.algorithm cimport pop_heap
+ from libcpp.algorithm cimport push_heap
+@@ -125,6 +125,34 @@
+     float64_t lower_bound
+     float64_t upper_bound
+ 
++cdef inline bint _guard_valid_weights(const float64_t[:] weights) noexcept nogil:
++    cdef intp_t i
++    cdef bint has_positive = False
++    if weights is None:
++        return True
++    for i in range(weights.shape[0]):
++        if not isfinite(weights[i]) or weights[i] < 0:
++            return False
++        has_positive |= weights[i] > 0
++    return has_positive
++
++
++cdef inline bint _guard_single_label(
++    const float64_t[:, ::1] targets, const intp_t[::1] members,
++    intp_t start, intp_t end,
++) noexcept nogil:
++    # Splitter.init removes zero-weight rows. The caller validated all input weights.
++    cdef intp_t p
++    cdef float64_t first
++    if start == end:
++        return False
++    first = targets[members[start], 0]
++    for p in range(start + 1, end):
++        if targets[members[p], 0] != first:
++            return False
++    return True
++
++
+ cdef class DepthFirstTreeBuilder(TreeBuilder):
+     """Build a decision tree in depth-first fashion."""
+ 
+@@ -168,6 +196,15 @@
+         cdef float64_t min_weight_leaf = self.min_weight_leaf
+         cdef intp_t min_samples_split = self.min_samples_split
+         cdef float64_t min_impurity_decrease = self.min_impurity_decrease
++
++        # Restrict this research guard to the frozen dense, single-output classifier.
++        from ._splitter import BestSplitter
++        from ._criterion import Gini
++        cdef bint enable_support_guard = (
++            type(splitter) is BestSplitter and type(splitter.criterion) is Gini
++            and tree.n_outputs == 1 and not splitter.with_monotonic_cst
++            and _guard_valid_weights(sample_weight)
++        )
+ 
+         # Recursive partition (without actual recursion)
+         splitter.init(X, y, sample_weight, missing_values_in_feature_mask)
+@@ -240,6 +277,9 @@
+ 
+                 # impurity == 0 with tolerance due to rounding errors
+                 is_leaf = is_leaf or parent_record.impurity <= EPSILON
++
++                if not is_leaf and enable_support_guard:
++                    is_leaf = _guard_single_label(y, splitter.samples, start, end)
+ 
+                 if not is_leaf:
+                     splitter.node_split(
